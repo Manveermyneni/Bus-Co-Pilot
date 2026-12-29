@@ -1,0 +1,1 @@
+[out:json][timeout:90];way[highway~"^(trunk|primary|secondary|tertiary|unclassified)(_link)?$"](16.40,80.50,16.62,80.78);out tags geom;

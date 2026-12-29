@@ -1,0 +1,1 @@
+[out:json][timeout:40];relation(id:17386923,19352518,19365640,19365994,19365995);out geom;node(r);out body;
