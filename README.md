@@ -37,7 +37,7 @@ py -m venv .venv
 
 On a Mac you can also double-click `Start website.command`: it sets everything up and opens the website.
 
-Open <http://localhost:8540>. The map background needs internet; everything else works offline.
+Open <http://localhost:8540>. To stop the website, press Ctrl + C in the terminal. The map background needs internet; everything else works offline.
 API documentation: <http://localhost:8540/docs>
 
 The earlier Streamlit version still works as a backup: `.venv/bin/streamlit run app.py`.
