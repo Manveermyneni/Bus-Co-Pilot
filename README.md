@@ -5,7 +5,7 @@ A website that helps bus depot managers and route planners. It has two parts:
 | Page | What it does | Status |
 |---|---|---|
 | **Routes** | Shows places in and around Vijayawada where no bus was found on the map, and suggests stops, extensions and new routes | Working, on real OpenStreetMap data |
-| **Fleet** | Shows which buses to check first, and why | Page is working. **The trained model still has to be added** |
+| **Fleet** | Shows which buses to check first, and why | Working, with the trained model |
 
 The system suggests. People accept, edit or reject.
 
@@ -53,7 +53,7 @@ Tests: `.venv/bin/python -m pytest -q` (Windows: `.venv\Scripts\python -m pytest
 | "No bus found" | None **on the map**. OSM does not have every APSRTC route or stop |
 | Trip times and bus counts | Estimates from distance and speed |
 | Engine readings (`data/bus_daily_readings.csv`) | The team's synthetic dataset |
-| Risk scores (`data/model_results/`) | **Placeholder** model, made by `scripts/make_placeholder_predictions.py` |
+| Risk scores (`data/model_results/`) | Trained random forest, from `fleet_ml/`, exported by `scripts/export_fleet_results.py` |
 
 The website uses no passenger, delay or cost data. The Streamlit backup still shows the older demo with
 sample routes S1 to S8 and synthetic passengers (`data/routes/`).
