@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    background-color: var(--color-bg);
+    color: var(--color-body);
+  }
+
+  html[lang="te"] {
+    line-height: 1.75;
+  }
+
+  html.dark {
+    background-color: #020617;
+    color: #f8fafc;
+  }
+
+  html.high-contrast {
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  html.high-contrast body {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  html.high-contrast a,
+  html.high-contrast button {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  html.dark :focus-visible {
+    outline-color: #a5b4fc;
+  }
+
+  html.high-contrast :focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 2px;
+  }
+}
+
+/* One-page clean print layout for Depot Job Card */
+.print-job-card {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .print-job-card,
+  .print-job-card * {
+    visibility: visible;
+  }
+
+  .print-job-card {
+    display: block !important;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 8mm;
+    font-size: 11pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

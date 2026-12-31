@@ -1,0 +1,38 @@
+{
+  "title": "Bus Co-Pilot — AI Governance & Responsible Deployment Summary",
+  "framework": "MeitY India AI Governance Guidelines",
+  "synthetic_data_disclosure": "All telemetry readings, bus baselines, and breakdown labels in this system are synthetically generated. Model metrics reflect performance on planted degradation rules and must NOT be treated as validated field performance.",
+  "personal_data_statement": "This system collects zero driver or passenger personal data. Only vehicle telemetry (bus_id) and pseudonymous officer_code values are stored in the operational feedback log.",
+  "principles_mapping": [
+    {
+      "principle": "Trust, Safety & Reliability",
+      "implementation": "Chronological purged splits prevent leakage; 95% cluster-bootstrap CIs quantify uncertainty; right-censored days (358-364) are tagged pending_horizon and excluded from metrics; SQLite WAL append-only feedback log preserves audit integrity."
+    },
+    {
+      "principle": "People First & Human Oversight",
+      "implementation": "Decision-support only. Every page displays the synthetic-data banner. Depot officers record binding decisions (schedule_docking, monitor_next_schedule, hold_off_road, dismiss_false_alert) with pseudonymous role and code."
+    },
+    {
+      "principle": "Explainability & Transparency",
+      "implementation": "Every bus-day score includes 3 plain-English SHAP reasons derived from the underlying RandomForest alongside per-bus baseline ±2σ telemetry bands and documented model limitations."
+    },
+    {
+      "principle": "Privacy by Design & Data Minimization",
+      "implementation": "No driver names, employee IDs, passenger identifiers, CCTV, or GPS traces are ingested. Officer feedback uses pseudonymous officer_code values only."
+    },
+    {
+      "principle": "Accountability & Auditability",
+      "implementation": "Append-only SQLite feedback table blocks UPDATE/DELETE via triggers. Corrections append a new row referencing supersedes_id, server-stamped with model_version, risk_score_at_decision, and UTC timestamp."
+    },
+    {
+      "principle": "Fairness & Robustness Across Assets",
+      "implementation": "Per-bus causal baselines normalize heterogeneous bus operating regimes; 5-fold GroupKFold by bus_id verifies generalization to unseen buses."
+    }
+  ],
+  "known_limitations": [
+    "Synthetic dataset generated with planted pre-breakdown sensor drift rules; real depot CAN-bus telemetry will exhibit unmodeled failure modes and noise.",
+    "Validation slice (days 211-250) contains only ~20 breakdown events, making probability calibration approximate.",
+    "SHAP local reasons explain the uncalibrated underlying RandomForest inside CalibratedClassifierCV.",
+    "Inspection job-card checklists are illustrative and must be validated with qualified depot staff before operational use."
+  ]
+}

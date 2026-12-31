@@ -84,7 +84,7 @@ def test_road_pieces_are_chained_in_any_direction():
     assert join_parts([[b, a], [b, c], [d, c]]) == [[a, b, b, c, c, d]]
 
 
-@pytest.mark.parametrize("path", ["/", "/style.css", "/app.js", "/vendor/leaflet.js"])
+@pytest.mark.parametrize("path", ["/", "/routes", "/docs"])
 def test_site_files_are_served(path):
     res = api.get(path)
     assert res.status_code == 200 and res.headers["cache-control"] == "no-cache"

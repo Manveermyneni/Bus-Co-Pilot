@@ -6,7 +6,7 @@ features and scores using the existing trained model, and writes
 outputs/scenario/<name>_risk.parquet.
 
 Example:
-    python -m src.inject_scenario --name bus014_drift --bus BUS-014 \
+    python -m fleet_ml.inject_scenario --name bus014_drift --bus BUS-014 \
         --start-day 340 --days 10 \
         --set coolant_temp_c=+4 oil_pressure_kpa=-30 battery_voltage=-0.6
 """
@@ -99,7 +99,7 @@ def _load_thresholds(thresholds_path: Path = THRESHOLDS_PATH) -> tuple[float, fl
     """Load saved validation risk-band thresholds from outputs/risk_thresholds.json."""
     if not thresholds_path.exists():
         raise FileNotFoundError(
-            f"Thresholds file not found at {thresholds_path}. Run `python -m src.score` first."
+            f"Thresholds file not found at {thresholds_path}. Run `python -m fleet_ml.score` first."
         )
     payload = json.loads(thresholds_path.read_text(encoding="utf-8"))
     return float(payload["high_threshold"]), float(payload["medium_threshold"])

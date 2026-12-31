@@ -1,0 +1,90 @@
+{
+  "model_version": "1.1.0",
+  "trained_at_utc": "2026-12-30T05:16:48.041832+00:00",
+  "dataset_type": "synthetic",
+  "feature_count": 75,
+  "split_boundaries": {
+    "warmup_days": 45,
+    "horizon_days": 7,
+    "purge_gap_days": 7,
+    "fit": [
+      45,
+      203
+    ],
+    "purge_fit_val": [
+      204,
+      210
+    ],
+    "val_calibration": [
+      211,
+      250
+    ],
+    "purge_val_test": [
+      251,
+      257
+    ],
+    "test": [
+      258,
+      357
+    ],
+    "right_censored_pending_horizon": [
+      358,
+      364
+    ],
+    "validation_breakdown_events": 20
+  },
+  "risk_band_thresholds": {
+    "medium_threshold": 0.040947,
+    "high_threshold": 0.582954,
+    "medium_target_alerts_per_day": 8.0,
+    "high_target_alerts_per_day": 3.0
+  },
+  "baseline_fallbacks": {
+    "clean": 19686,
+    "carried_forward": 418,
+    "unmasked_fallback": 1796
+  },
+  "headline_metrics_with_ci": {
+    "model": "RF (calibrated)",
+    "pr_auc": 0.8667,
+    "pr_auc_95_ci": [
+      0.8332,
+      0.8967
+    ],
+    "roc_auc": 0.9664,
+    "event_recall": 0.9722,
+    "event_recall_95_ci": [
+      0.913,
+      1.0
+    ],
+    "events_detected": 35,
+    "events_total": 36,
+    "median_lead_time_days": 6.0,
+    "alerts_per_day": 2.04,
+    "precision_at_top5_day": 0.446,
+    "precision_at_top5_95_ci": [
+      0.3019,
+      0.528
+    ],
+    "bootstrap_resamples": 1000
+  },
+  "no_fault_code_ablation_with_ci": {
+    "pr_auc": 0.8568,
+    "pr_auc_95_ci": [
+      0.8104,
+      0.8997
+    ],
+    "event_recall": 0.9167,
+    "event_recall_95_ci": [
+      0.8286,
+      1.0
+    ],
+    "events_detected": 33,
+    "events_total": 36,
+    "precision_at_top5_day": 0.438,
+    "precision_at_top5_95_ci": [
+      0.29,
+      0.5181
+    ]
+  }
+}

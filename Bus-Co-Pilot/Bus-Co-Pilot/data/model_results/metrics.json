@@ -1,0 +1,10 @@
+{
+  "model_name": "Placeholder random forest",
+  "is_placeholder": true,
+  "threshold": 40,
+  "precision": 0.74,
+  "recall": 0.7,
+  "average_precision": 0.736,
+  "share_of_days_before_breakdown": 0.043,
+  "evaluated_on": "days 278-357, later than all training days"
+}

@@ -1,0 +1,13 @@
+route_id,route_name,length_km,source
+5G,Kaleswara Rao Market - Auto Nagar,7.7,OpenStreetMap
+16RR,Kaleswara Rao Market - Rajarajeswari Peta,7.9,OpenStreetMap
+345,Vijayawada - Amaravati Temple,50.4,OpenStreetMap
+GNT,Guntur - Vijayawada (Pallevelugu),33.2,OpenStreetMap
+S1,Vijayawada Bus Station (PNBS) - Poranki (sample),13.0,Sample
+S2,Vijayawada Railway Station - Tadigadapa (sample),13.2,Sample
+S3,Vijayawada Bus Station (PNBS) - Church Center (sample),5.5,Sample
+S4,Vijayawada Railway Station - Nidamanuru (sample),16.0,Sample
+S5,Vijayawada Bus Station (PNBS) - Ibrahimpatnam City (sample),17.0,Sample
+S6,Vijayawada Bus Station (PNBS) - Tenali Flyover (sample),15.4,Sample
+S7,Vijayawada Railway Station - Ramavarappadu Outer Ring (sample),9.4,Sample
+S8,"Benz Circle - APSRTC Bus Station, Kankipadu (sample)",17.8,Sample

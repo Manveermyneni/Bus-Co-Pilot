@@ -1,18 +1,7 @@
 .venv/
-__pycache__/
+**/__pycache__/
+*.pyc
 .pytest_cache/
-.DS_Store
-.claude/
-data/decisions.db
-# copies made for sharing, and slides
-bus_copilot_dataset/
-osm_vijayawada_bus_data/
-*.zip
-*.pptx
-*.pdf
-
-outputs/
-models/
-
-outputs/
-models/
+frontend/node_modules/
+frontend/dist/
+backups/

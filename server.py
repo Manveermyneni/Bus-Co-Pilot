@@ -10,15 +10,22 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 import decisions
+from backend.main import router as fleet_health_router
+from fleet_engine.config import FIGURES_DIR
 from fleet_engine.results import load_metrics, load_predictions, load_readings
 from route_engine.osm_plan import load as load_plan
 from route_engine.report import osm_report
 
 WEB = Path(__file__).resolve().parent / "web"
+FRONTEND_DIST = Path(__file__).resolve().parent / "frontend" / "dist"
 OSM_LOG = "osm_route"  # kept apart from decisions on the old sample routes ("route")
 app = FastAPI(title="Bus Co-Pilot API")
 plan = lru_cache(load_plan)
 readings = lru_cache(load_readings)
+
+app.include_router(fleet_health_router)
+FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+app.mount("/static/figures", StaticFiles(directory=str(FIGURES_DIR)), name="figures")
 
 
 def records(df):
@@ -119,12 +126,44 @@ def get_report():
         "Content-Disposition": 'attachment; filename="accepted_route_changes.md"'})
 
 
+@app.get("/classic")
+def classic_home():
+    classic_index = WEB / "index.html"
+    if not classic_index.exists():
+        raise HTTPException(
+            503,
+            "Legacy web/ folder is missing. Copy web/ from your friend's clone to enable /classic.",
+        )
+    return FileResponse(classic_index)
+
+
+if WEB.exists():
+    app.mount("/classic", StaticFiles(directory=WEB, html=True), name="classic")
+
+
 @app.get("/")
 def home():
-    return FileResponse(WEB / "index.html")
+    dist_index = FRONTEND_DIST / "index.html"
+    if not dist_index.exists():
+        raise HTTPException(503, "Frontend build missing. Run `npm run build` in frontend/.")
+    return FileResponse(dist_index)
 
 
-app.mount("/", StaticFiles(directory=WEB))
+if (FRONTEND_DIST / "assets").exists():
+    app.mount("/assets", StaticFiles(directory=FRONTEND_DIST / "assets"), name="assets")
+
+
+@app.get("/{full_path:path}")
+def spa_fallback(full_path: str):
+    if full_path.startswith(("api/", "static/", "classic", "docs", "openapi.json", "redoc")):
+        raise HTTPException(404, "Not found")
+    dist_index = FRONTEND_DIST / "index.html"
+    if dist_index.exists():
+        candidate = FRONTEND_DIST / full_path
+        if full_path and candidate.is_file():
+            return FileResponse(candidate)
+        return FileResponse(dist_index)
+    raise HTTPException(404, "Not found")
 
 if __name__ == "__main__":
     import uvicorn
