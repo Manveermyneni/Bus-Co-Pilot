@@ -1,0 +1,6 @@
+{
+  "medium_threshold": 0.040947,
+  "high_threshold": 0.582954,
+  "medium_target_alerts_per_day": 8.0,
+  "high_target_alerts_per_day": 3.0
+}

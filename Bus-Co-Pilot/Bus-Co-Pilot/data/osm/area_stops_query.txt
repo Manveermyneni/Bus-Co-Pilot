@@ -1,0 +1,1 @@
+[out:json][timeout:50];(node[highway=bus_stop](16.28,80.38,16.74,80.90);nwr[amenity=bus_station](16.28,80.38,16.74,80.90);node[public_transport=platform](16.28,80.38,16.74,80.90););out body center;

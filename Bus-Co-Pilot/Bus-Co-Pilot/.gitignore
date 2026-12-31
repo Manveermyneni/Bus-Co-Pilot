@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/
+data/decisions.db
+# copies made for sharing, and slides
+bus_copilot_dataset/
+osm_vijayawada_bus_data/
+*.zip
+*.pptx
+*.pdf

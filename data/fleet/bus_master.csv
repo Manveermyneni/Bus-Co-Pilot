@@ -1,0 +1,61 @@
+bus_id,bus_model,tank_capacity_l,seats,depot,assigned_route_id,assigned_route_length_km,first_departure_time,data_note
+BUS-001,Ashok Leyland Viking,350.0,52,PNBS Depot,5G,7.7,05:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-002,Tata Starbus Urban,320.0,44,Autonagar Depot,16RR,7.9,05:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-003,Ashok Leyland Lynx,300.0,40,Vijayawada Central,345,50.4,05:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-004,Tata LPO 1618 Express,400.0,55,PNBS Depot,GNT,33.2,05:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-005,Ashok Leyland Viking,350.0,52,Autonagar Depot,5G,7.7,05:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-006,Tata Starbus Urban,320.0,44,Vijayawada Central,16RR,7.9,05:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-007,Ashok Leyland Lynx,300.0,40,PNBS Depot,345,50.4,05:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-008,Tata LPO 1618 Express,400.0,55,Autonagar Depot,GNT,33.2,05:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-009,Ashok Leyland Viking,350.0,52,Vijayawada Central,5G,7.7,05:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-010,Tata Starbus Urban,320.0,44,PNBS Depot,16RR,7.9,05:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-011,Ashok Leyland Lynx,300.0,40,Autonagar Depot,345,50.4,05:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-012,Tata LPO 1618 Express,400.0,55,Vijayawada Central,GNT,33.2,05:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-013,Ashok Leyland Viking,350.0,52,PNBS Depot,5G,7.7,05:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-014,Tata Starbus Urban,320.0,44,Autonagar Depot,16RR,7.9,05:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-015,Ashok Leyland Lynx,300.0,40,Vijayawada Central,345,50.4,05:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-016,Tata LPO 1618 Express,400.0,55,PNBS Depot,GNT,33.2,05:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-017,Ashok Leyland Viking,350.0,52,Autonagar Depot,5G,7.7,06:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-018,Tata Starbus Urban,320.0,44,Vijayawada Central,16RR,7.9,06:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-019,Ashok Leyland Lynx,300.0,40,PNBS Depot,345,50.4,06:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-020,Tata LPO 1618 Express,400.0,55,Autonagar Depot,GNT,33.2,06:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-021,Ashok Leyland Viking,350.0,52,Vijayawada Central,5G,7.7,06:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-022,Tata Starbus Urban,320.0,44,PNBS Depot,16RR,7.9,06:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-023,Ashok Leyland Lynx,300.0,40,Autonagar Depot,345,50.4,06:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-024,Tata LPO 1618 Express,400.0,55,Vijayawada Central,GNT,33.2,06:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-025,Ashok Leyland Viking,350.0,52,PNBS Depot,5G,7.7,06:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-026,Tata Starbus Urban,320.0,44,Autonagar Depot,16RR,7.9,06:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-027,Ashok Leyland Lynx,300.0,40,Vijayawada Central,345,50.4,06:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-028,Tata LPO 1618 Express,400.0,55,PNBS Depot,GNT,33.2,06:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-029,Ashok Leyland Viking,350.0,52,Autonagar Depot,5G,7.7,06:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-030,Tata Starbus Urban,320.0,44,Vijayawada Central,16RR,7.9,06:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-031,Ashok Leyland Lynx,300.0,40,PNBS Depot,345,50.4,06:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-032,Tata LPO 1618 Express,400.0,55,Autonagar Depot,GNT,33.2,06:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-033,Ashok Leyland Viking,350.0,52,Vijayawada Central,5G,7.7,07:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-034,Tata Starbus Urban,320.0,44,PNBS Depot,16RR,7.9,07:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-035,Ashok Leyland Lynx,300.0,40,Autonagar Depot,345,50.4,07:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-036,Tata LPO 1618 Express,400.0,55,Vijayawada Central,GNT,33.2,07:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-037,Ashok Leyland Viking,350.0,52,PNBS Depot,5G,7.7,07:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-038,Tata Starbus Urban,320.0,44,Autonagar Depot,16RR,7.9,07:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-039,Ashok Leyland Lynx,300.0,40,Vijayawada Central,345,50.4,07:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-040,Tata LPO 1618 Express,400.0,55,PNBS Depot,GNT,33.2,07:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-041,Ashok Leyland Viking,350.0,52,Autonagar Depot,5G,7.7,07:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-042,Tata Starbus Urban,320.0,44,Vijayawada Central,16RR,7.9,07:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-043,Ashok Leyland Lynx,300.0,40,PNBS Depot,345,50.4,07:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-044,Tata LPO 1618 Express,400.0,55,Autonagar Depot,GNT,33.2,07:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-045,Ashok Leyland Viking,350.0,52,Vijayawada Central,5G,7.7,07:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-046,Tata Starbus Urban,320.0,44,PNBS Depot,16RR,7.9,07:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-047,Ashok Leyland Lynx,300.0,40,Autonagar Depot,345,50.4,07:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-048,Tata LPO 1618 Express,400.0,55,Vijayawada Central,GNT,33.2,07:45,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-049,Ashok Leyland Viking,350.0,52,PNBS Depot,5G,7.7,08:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-050,Tata Starbus Urban,320.0,44,Autonagar Depot,16RR,7.9,08:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-051,Ashok Leyland Lynx,300.0,40,Vijayawada Central,345,50.4,08:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-052,Tata LPO 1618 Express,400.0,55,PNBS Depot,GNT,33.2,08:00,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-053,Ashok Leyland Viking,350.0,52,Autonagar Depot,5G,7.7,08:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-054,Tata Starbus Urban,320.0,44,Vijayawada Central,16RR,7.9,08:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-055,Ashok Leyland Lynx,300.0,40,PNBS Depot,345,50.4,08:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-056,Tata LPO 1618 Express,400.0,55,Autonagar Depot,GNT,33.2,08:15,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-057,Ashok Leyland Viking,350.0,52,Vijayawada Central,5G,7.7,08:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-058,Tata Starbus Urban,320.0,44,PNBS Depot,16RR,7.9,08:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-059,Ashok Leyland Lynx,300.0,40,Autonagar Depot,345,50.4,08:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC
+BUS-060,Tata LPO 1618 Express,400.0,55,Vijayawada Central,GNT,33.2,08:30,synthetic; PLACEHOLDER tank_capacity_l to confirm with APSRTC

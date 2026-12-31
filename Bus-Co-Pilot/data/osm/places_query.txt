@@ -1,0 +1,1 @@
+[out:json][timeout:40];node[place~"^(town|suburb|quarter|neighbourhood|village|hamlet)$"](16.40,80.50,16.62,80.78);out body;

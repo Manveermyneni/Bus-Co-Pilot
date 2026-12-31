@@ -1,0 +1,2785 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T07:00:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 245636020,
+  "lat": 16.4099861,
+  "lon": 80.6113866,
+  "tags": {
+    "AND_a_nosr_p": "10012975",
+    "name": "Pedda Vadlapudi",
+    "name:te": "పెద్ద వడ్లపూడి",
+    "place": "village",
+    "postal_code": "522302",
+    "source": "AND",
+    "wikidata": "Q7159017"
+  }
+},
+{
+  "type": "node",
+  "id": 245636141,
+  "lat": 16.4387050,
+  "lon": 80.7647019,
+  "tags": {
+    "name": "Kankipadu",
+    "name:te": "కంకిపాడు",
+    "place": "village",
+    "population": "14616",
+    "population:date": "2011",
+    "postal_code": "521151",
+    "source": "AND",
+    "wikidata": "Q3428285"
+  }
+},
+{
+  "type": "node",
+  "id": 245636315,
+  "lat": 16.4318209,
+  "lon": 80.5688069,
+  "tags": {
+    "capital": "6",
+    "is_in:city": "Amaravati",
+    "name": "Mangalagiri",
+    "name:ja": "マンガルギリ",
+    "name:kn": "ಮಂಗಳಗಿರಿ",
+    "name:ko": "망갈라기리",
+    "name:ml": "മംഗളഗിരി",
+    "name:te": "మంగళగిరి",
+    "place": "suburb",
+    "population": "73613",
+    "population:date": "2011",
+    "postal_code": "522503",
+    "wikidata": "Q2349939"
+  }
+},
+{
+  "type": "node",
+  "id": 245636415,
+  "lat": 16.4791081,
+  "lon": 80.6183400,
+  "tags": {
+    "name": "Tadepalle",
+    "name:kn": "ತಾಡೇಪಲ್ಲಿ",
+    "name:ml": "താഡേപ്പള്ളി",
+    "name:te": "తాడేపల్లి",
+    "place": "suburb",
+    "population": "64149",
+    "population:date": "2011",
+    "postal_code": "522501",
+    "source": "AND",
+    "wikidata": "Q3425864"
+  }
+},
+{
+  "type": "node",
+  "id": 1685799127,
+  "lat": 16.5215459,
+  "lon": 80.7782295,
+  "tags": {
+    "name": "Kesarapalle",
+    "name:te": "కేసరపల్లి",
+    "place": "suburb",
+    "postal_code": "521102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12919804",
+    "wikipedia": "en:Kesarapalle"
+  }
+},
+{
+  "type": "node",
+  "id": 1685808056,
+  "lat": 16.5734294,
+  "lon": 80.5686883,
+  "tags": {
+    "name": "Rayanapadu",
+    "name:te": "రాయనపాడు",
+    "place": "village",
+    "postal_code": "521241",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12449863"
+  }
+},
+{
+  "type": "node",
+  "id": 1946892981,
+  "lat": 16.4036144,
+  "lon": 80.7294261,
+  "tags": {
+    "name": "Madduru",
+    "name:te": "మద్దూరు",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12445146"
+  }
+},
+{
+  "type": "node",
+  "id": 1946893468,
+  "lat": 16.4173231,
+  "lon": 80.7159936,
+  "tags": {
+    "name": "Kasaraneni Vari Palem",
+    "name:te": "కాసరనేనివారిపాలెం",
+    "place": "village",
+    "wikidata": "Q6374031"
+  }
+},
+{
+  "type": "node",
+  "id": 1946893737,
+  "lat": 16.4303310,
+  "lon": 80.6993854,
+  "tags": {
+    "name": "Chodavaram",
+    "name:te": "చోడవరం",
+    "place": "village",
+    "postal_code": "521139",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12427055"
+  }
+},
+{
+  "type": "node",
+  "id": 1946894134,
+  "lat": 16.4599660,
+  "lon": 80.6856954,
+  "tags": {
+    "name": "Peda Pulipaka",
+    "name:te": "పెద్దపులిపాక",
+    "place": "village",
+    "postal_code": "521134",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7159003"
+  }
+},
+{
+  "type": "node",
+  "id": 1946894702,
+  "lat": 16.4722303,
+  "lon": 80.7000720,
+  "tags": {
+    "name": "Tadigadapa",
+    "name:kn": "ತಾಡಿಗಡಪ",
+    "name:te": "తాడిగడప",
+    "place": "town",
+    "wikidata": "Q15702707"
+  }
+},
+{
+  "type": "node",
+  "id": 1946895008,
+  "lat": 16.4658874,
+  "lon": 80.7180033,
+  "tags": {
+    "name": "Penamaluru",
+    "name:te": "పెనమలూరు",
+    "place": "village",
+    "postal_code": "521139",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7162192"
+  }
+},
+{
+  "type": "node",
+  "id": 1946896811,
+  "lat": 16.4421646,
+  "lon": 80.7415280,
+  "tags": {
+    "name": "Gosala",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 1946897530,
+  "lat": 16.4407449,
+  "lon": 80.7373682,
+  "tags": {
+    "name": "Vanukuru",
+    "name:te": "వణుకూరు",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12452035"
+  }
+},
+{
+  "type": "node",
+  "id": 1946898553,
+  "lat": 16.4191755,
+  "lon": 80.7577503,
+  "tags": {
+    "name": "Godavarru",
+    "name:te": "గొడవర్రు",
+    "place": "village",
+    "wikidata": "Q12424292"
+  }
+},
+{
+  "type": "node",
+  "id": 1946899317,
+  "lat": 16.4064962,
+  "lon": 80.7744872,
+  "tags": {
+    "name": "Prodduturu",
+    "name:te": "ప్రొద్దుటూరు",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12439341"
+  }
+},
+{
+  "type": "node",
+  "id": 3785743714,
+  "lat": 16.4760802,
+  "lon": 80.7416300,
+  "tags": {
+    "name": "Ganguru",
+    "name:te": "గంగూరు",
+    "place": "village",
+    "postal_code": "521139",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q17053359"
+  }
+},
+{
+  "type": "node",
+  "id": 4734162669,
+  "lat": 16.4979700,
+  "lon": 80.6064284,
+  "tags": {
+    "name": "Seethanagaram",
+    "name:te": "సీతానగరం",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4734162670,
+  "lat": 16.4834915,
+  "lon": 80.5767106,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Penumaka",
+    "name:te": "పెనుమాక",
+    "place": "suburb",
+    "postal_code": "522501",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q13002878"
+  }
+},
+{
+  "type": "node",
+  "id": 4734167938,
+  "lat": 16.4954289,
+  "lon": 80.5861647,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Undavalli",
+    "name:te": "ఉండవల్లి",
+    "place": "suburb",
+    "postal_code": "522501",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q19359239"
+  }
+},
+{
+  "type": "node",
+  "id": 4750869722,
+  "lat": 16.4843849,
+  "lon": 80.7761031,
+  "tags": {
+    "name": "Uppaluru",
+    "name:te": "ఉప్పలూరు",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12416408"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883393,
+  "lat": 16.6100383,
+  "lon": 80.7241518,
+  "tags": {
+    "name": "Madalavarigudem",
+    "name:te": "మాదలవారిగూడెం",
+    "place": "village",
+    "wikidata": "Q6726205"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883394,
+  "lat": 16.5888170,
+  "lon": 80.7534814,
+  "tags": {
+    "name": "Mudirajupalem",
+    "name:te": "ముదిరాజుపాలెం",
+    "place": "village",
+    "wikidata": "Q6931824"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883395,
+  "lat": 16.5380878,
+  "lon": 80.7329464,
+  "tags": {
+    "name": "Savarigudem",
+    "name:te": "సవరిగూడెం",
+    "place": "village",
+    "postal_code": "521107",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12456236"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883398,
+  "lat": 16.5895162,
+  "lon": 80.7636282,
+  "tags": {
+    "name": "Gopavarapugudem",
+    "name:te": "గోపవరపుగూడెం",
+    "place": "village",
+    "postal_code": "521101",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12424486"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883399,
+  "lat": 16.5621737,
+  "lon": 80.7584998,
+  "tags": {
+    "name": "Purushottapatnam",
+    "name:te": "పురుషోత్తపట్నం",
+    "place": "village",
+    "postal_code": "521101",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12438292"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883470,
+  "lat": 16.5889301,
+  "lon": 80.7230544,
+  "tags": {
+    "name": "Surampalli",
+    "name:te": "సూరంపల్లి",
+    "place": "village",
+    "postal_code": "521212",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7645366"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883471,
+  "lat": 16.5798609,
+  "lon": 80.7089567,
+  "tags": {
+    "name": "Ramachandrapuram",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883472,
+  "lat": 16.5575974,
+  "lon": 80.7270670,
+  "tags": {
+    "name": "Vedurupavuluru",
+    "name:te": "వెదురుపావులూరు",
+    "place": "village",
+    "postal_code": "521107",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12453319"
+  }
+},
+{
+  "type": "node",
+  "id": 4750883734,
+  "lat": 16.6040958,
+  "lon": 80.7792708,
+  "tags": {
+    "name": "Gollanapalle",
+    "name:te": "గొల్లనపల్లి",
+    "place": "village",
+    "postal_code": "521101",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12424304"
+  }
+},
+{
+  "type": "node",
+  "id": 4754865434,
+  "lat": 16.5984884,
+  "lon": 80.5129570,
+  "tags": {
+    "name": "West Ibrahimpatnam",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4759481049,
+  "lat": 16.6023428,
+  "lon": 80.5586565,
+  "tags": {
+    "name": "Elaprolu",
+    "name:te": "ఎలప్రోలు",
+    "place": "village",
+    "postal_code": "521228",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q5353513"
+  }
+},
+{
+  "type": "node",
+  "id": 4759485234,
+  "lat": 16.6003249,
+  "lon": 80.5786529,
+  "tags": {
+    "name": "Paidurupadu",
+    "name:te": "పైదురుపాడు",
+    "place": "village",
+    "postal_code": "521241",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12438715"
+  }
+},
+{
+  "type": "node",
+  "id": 4759485235,
+  "lat": 16.6090694,
+  "lon": 80.6186950,
+  "tags": {
+    "name": "Tadepalle",
+    "name:te": "తాడేపల్లి",
+    "place": "village",
+    "wikidata": "Q7674448"
+  }
+},
+{
+  "type": "node",
+  "id": 4759517933,
+  "lat": 16.4606571,
+  "lon": 80.7544469,
+  "tags": {
+    "name": "Edupugallu",
+    "name:te": "ఈడుపుగల్లు",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12415926"
+  }
+},
+{
+  "type": "node",
+  "id": 4793653626,
+  "lat": 16.5787507,
+  "lon": 80.6838140,
+  "tags": {
+    "name": "Nunna",
+    "name:te": "నున్న",
+    "place": "village",
+    "postal_code": "521212",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q15262994",
+    "wikipedia": "en:Nunna"
+  }
+},
+{
+  "type": "node",
+  "id": 5127911165,
+  "lat": 16.5204602,
+  "lon": 80.5242362,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Mandadam",
+    "name:te": "మందడం",
+    "place": "suburb",
+    "postal_code": "522237",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q13005237"
+  }
+},
+{
+  "type": "node",
+  "id": 5127911166,
+  "lat": 16.5320357,
+  "lon": 80.5084325,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Modugalankapalem",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5128169236,
+  "lat": 16.4565149,
+  "lon": 80.5696382,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Yerrupalem",
+    "name:te": "యర్రబాలె౦",
+    "place": "suburb",
+    "postal_code": "522502",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5128361719,
+  "lat": 16.4878897,
+  "lon": 80.5566458,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Krishnayapalem",
+    "name:te": "కృష్ణాయపాలెం",
+    "place": "suburb",
+    "postal_code": "522502",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q15692937"
+  }
+},
+{
+  "type": "node",
+  "id": 5129313722,
+  "lat": 16.4873041,
+  "lon": 80.5032849,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Ainavolu",
+    "place": "suburb",
+    "postal_code": "522237",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5310035648,
+  "lat": 16.4289258,
+  "lon": 80.5891908,
+  "tags": {
+    "name": "Atmakuru",
+    "name:te": "ఆత్మకూరు",
+    "place": "neighbourhood",
+    "postal_code": "522302",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q15689724"
+  }
+},
+{
+  "type": "node",
+  "id": 5382536547,
+  "lat": 16.4535107,
+  "lon": 80.5257572,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Kuragallu",
+    "name:te": "కురగల్లు",
+    "place": "suburb",
+    "postal_code": "522240",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q15692780"
+  }
+},
+{
+  "type": "node",
+  "id": 5382536548,
+  "lat": 16.4312374,
+  "lon": 80.5257042,
+  "tags": {
+    "name": "Nidamarru",
+    "name:te": "నిడమర్రు",
+    "place": "suburb",
+    "wikidata": "Q15705595"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677884,
+  "lat": 16.4583260,
+  "lon": 80.5814428,
+  "tags": {
+    "name": "Dolas Nagar",
+    "name:te": "డోలాస్‌ నగర్‌",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677890,
+  "lat": 16.4152357,
+  "lon": 80.6509781,
+  "tags": {
+    "name": "Nutakki",
+    "name:te": "నూతక్కి",
+    "place": "village",
+    "postal_code": "522303",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7070406"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677891,
+  "lat": 16.4287686,
+  "lon": 80.6570399,
+  "tags": {
+    "name": "Chirravuru",
+    "name:te": "చిర్రావూరు",
+    "place": "village",
+    "postal_code": "522303",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12997128"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677892,
+  "lat": 16.4267207,
+  "lon": 80.6270635,
+  "tags": {
+    "name": "Mellempudi",
+    "name:te": "మెల్లెంపూడి",
+    "place": "village",
+    "postal_code": "522303",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q13006887",
+    "wikipedia": "en:Mellempudi"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677896,
+  "lat": 16.4028237,
+  "lon": 80.5581522,
+  "tags": {
+    "name": "Chinakakani",
+    "name:te": "చినకాకాని",
+    "place": "village",
+    "postal_code": "522508",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q18347376"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677898,
+  "lat": 16.4620153,
+  "lon": 80.6174397,
+  "tags": {
+    "name": "Kunchanapalli",
+    "name:te": "కుంచనపల్లి",
+    "place": "village",
+    "postal_code": "522501",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6444220"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677901,
+  "lat": 16.4878433,
+  "lon": 80.5980497,
+  "tags": {
+    "name": "Polakampadu",
+    "name:te": "పోలకంపాడు",
+    "place": "suburb",
+    "postal_code": "522501",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677902,
+  "lat": 16.4701538,
+  "lon": 80.5889332,
+  "tags": {
+    "name": "Nulakapeta",
+    "name:te": "నులకపేట",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677907,
+  "lat": 16.5393431,
+  "lon": 80.5144653,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Uddandrayanipalem",
+    "place": "neighbourhood",
+    "postal_code": "534240",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677908,
+  "lat": 16.5326540,
+  "lon": 80.5336496,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Tallayapalem",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5382677910,
+  "lat": 16.5137204,
+  "lon": 80.5520146,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Venkatapalem",
+    "name:te": "వెంకటపాలెం",
+    "place": "suburb",
+    "postal_code": "522237",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7920073"
+  }
+},
+{
+  "type": "node",
+  "id": 5523175458,
+  "lat": 16.5712541,
+  "lon": 80.7593953,
+  "tags": {
+    "name": "Kondapavuluru",
+    "name:te": "కొండపవుల్లూరు",
+    "place": "village",
+    "wikidata": "Q12420903"
+  }
+},
+{
+  "type": "node",
+  "id": 5523175459,
+  "lat": 16.5535767,
+  "lon": 80.7250159,
+  "tags": {
+    "name": "Mustabada",
+    "place": "village",
+    "postal_code": "521107",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5523175460,
+  "lat": 16.5255716,
+  "lon": 80.7469083,
+  "tags": {
+    "name": "Jakkulanekkalam",
+    "name:te": "జక్కులనెక్కాలం",
+    "place": "village",
+    "postal_code": "521102",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12427702"
+  }
+},
+{
+  "type": "node",
+  "id": 5523175461,
+  "lat": 16.5094182,
+  "lon": 80.7498266,
+  "tags": {
+    "name": "Gudavalli",
+    "name:te": "గూడవల్లి",
+    "place": "village",
+    "postal_code": "521104",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12424146"
+  }
+},
+{
+  "type": "node",
+  "id": 5523175462,
+  "lat": 16.4956512,
+  "lon": 80.7590783,
+  "tags": {
+    "name": "Velpuru",
+    "name:te": "వేల్పూరు",
+    "place": "village",
+    "postal_code": "521104",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12453346"
+  }
+},
+{
+  "type": "node",
+  "id": 5640389370,
+  "lat": 16.4452268,
+  "lon": 80.6330809,
+  "tags": {
+    "name": "Gundimeda",
+    "name:te": "గుండిమెడ",
+    "place": "village",
+    "postal_code": "522303",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q15698293"
+  }
+},
+{
+  "type": "node",
+  "id": 5640389371,
+  "lat": 16.4375441,
+  "lon": 80.6154156,
+  "tags": {
+    "name": "Ippatam",
+    "name:te": "ఇప్పటం",
+    "place": "village",
+    "population": "0",
+    "postal_code": "522302",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12991501"
+  }
+},
+{
+  "type": "node",
+  "id": 5640389372,
+  "lat": 16.4523348,
+  "lon": 80.6083471,
+  "tags": {
+    "name": "Kolanukonda",
+    "name:te": "కొలనుకొండ",
+    "place": "village",
+    "postal_code": "522302",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q6427052"
+  }
+},
+{
+  "type": "node",
+  "id": 5640389373,
+  "lat": 16.4470335,
+  "lon": 80.6114786,
+  "tags": {
+    "name": "Vaddeswaram",
+    "name:kn": "ವಡ್ಡೇಶ್ವರಂ",
+    "name:te": "వడ్డేశ్వరం",
+    "place": "town",
+    "postal_code": "522302",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q19899111",
+    "wikipedia": "en:Vaddeswaram"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738542,
+  "lat": 16.5717014,
+  "lon": 80.6824126,
+  "tags": {
+    "name": "Bodapadu",
+    "place": "village",
+    "postal_code": "521212",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738543,
+  "lat": 16.5803350,
+  "lon": 80.6683247,
+  "tags": {
+    "name": "Kundawarikandrika",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738544,
+  "lat": 16.5794445,
+  "lon": 80.6651485,
+  "tags": {
+    "name": "Patapadu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738545,
+  "lat": 16.5820030,
+  "lon": 80.6452185,
+  "tags": {
+    "name": "Apparaopeta",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738546,
+  "lat": 16.5841048,
+  "lon": 80.6533443,
+  "tags": {
+    "name": "Venkatapuram",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738547,
+  "lat": 16.5819400,
+  "lon": 80.6566801,
+  "tags": {
+    "name": "Sitarampuram",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738548,
+  "lat": 16.5691488,
+  "lon": 80.6309902,
+  "tags": {
+    "name": "Nainavaram",
+    "name:te": "నైనవరం",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738549,
+  "lat": 16.5650915,
+  "lon": 80.6262006,
+  "tags": {
+    "name": "Ambapuram",
+    "name:te": "అంబాపురం",
+    "place": "village",
+    "wikidata": "Q12413024"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738550,
+  "lat": 16.5847216,
+  "lon": 80.6106396,
+  "tags": {
+    "name": "Shabada",
+    "name:te": "షహబాదు",
+    "place": "village",
+    "wikidata": "Q13010768"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738551,
+  "lat": 16.5840853,
+  "lon": 80.6149080,
+  "tags": {
+    "name": "Jakkampudi",
+    "place": "village",
+    "postal_code": "533401",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 5645738553,
+  "lat": 16.6080699,
+  "lon": 80.5519312,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5645885358,
+  "lat": 16.5684883,
+  "lon": 80.5476910,
+  "tags": {
+    "name": "Guntupalle",
+    "name:te": "గుంటుపల్లి",
+    "place": "village",
+    "postal_code": "521241",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q5619488",
+    "wikipedia": "en:Guntupalli, NTR district"
+  }
+},
+{
+  "type": "node",
+  "id": 5645885359,
+  "lat": 16.5715614,
+  "lon": 80.5310072,
+  "tags": {
+    "name": "Tummalapalem",
+    "name:te": "తుమ్మలపాలెం",
+    "place": "village",
+    "wikidata": "Q12432334"
+  }
+},
+{
+  "type": "node",
+  "id": 5649146809,
+  "lat": 16.5972155,
+  "lon": 80.6198173,
+  "tags": {
+    "name": "Vemavaram",
+    "name:te": "వేమవరం",
+    "place": "village",
+    "postal_code": "533401",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7919469"
+  }
+},
+{
+  "type": "node",
+  "id": 7133971290,
+  "lat": 16.5940017,
+  "lon": 80.5225271,
+  "tags": {
+    "name": "Ibrahimpatnam",
+    "name:te": "ఇబ్రహీంపట్నం",
+    "place": "town",
+    "population": "29432",
+    "population:date": "2011",
+    "wikidata": "Q5984846"
+  }
+},
+{
+  "type": "node",
+  "id": 7688406707,
+  "lat": 16.5379928,
+  "lon": 80.6020556,
+  "tags": {
+    "name": "Joji Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 7688406712,
+  "lat": 16.5345173,
+  "lon": 80.5961395,
+  "tags": {
+    "name": "HB Colony",
+    "place": "neighbourhood",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11330388105,
+  "lat": 16.5100508,
+  "lon": 80.7200714,
+  "tags": {
+    "name": "Nidamanuru",
+    "name:te": "నిడమానూరు",
+    "place": "village",
+    "postal_code": "521104",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7030783",
+    "wikipedia": "en:Nidamanuru, Vijayawada"
+  }
+},
+{
+  "type": "node",
+  "id": 11330388155,
+  "lat": 16.4507829,
+  "lon": 80.7461245,
+  "tags": {
+    "name": "Gosala",
+    "place": "village",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11479000003,
+  "lat": 16.5261449,
+  "lon": 80.5930924,
+  "tags": {
+    "name": "Bhavanipuram",
+    "place": "village",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11479000004,
+  "lat": 16.5374528,
+  "lon": 80.5848974,
+  "tags": {
+    "name": "Gollapudi",
+    "name:te": "గొల్లపూడి",
+    "place": "village",
+    "postal_code": "521225",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q12996111",
+    "wikipedia": "en:Gollapudi, Vijayawada"
+  }
+},
+{
+  "type": "node",
+  "id": 11601632443,
+  "lat": 16.5018047,
+  "lon": 80.6759591,
+  "tags": {
+    "name": "Auto Nagar",
+    "name:te": "ఆటోనగర్",
+    "place": "neighbourhood",
+    "postal_code": "520007",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q22906581"
+  }
+},
+{
+  "type": "node",
+  "id": 11601647177,
+  "lat": 16.5068899,
+  "lon": 80.6225523,
+  "tags": {
+    "name": "Krishna Lanka",
+    "name:te": "కృష్ణలంక",
+    "place": "suburb",
+    "postal_code": "520013",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11601671632,
+  "lat": 16.4948783,
+  "lon": 80.6625370,
+  "tags": {
+    "name": "Patamata",
+    "name:te": "పటమట",
+    "place": "suburb",
+    "wikidata": "Q24944493",
+    "wikipedia": "en:Patamata"
+  }
+},
+{
+  "type": "node",
+  "id": 11601671633,
+  "lat": 16.4944401,
+  "lon": 80.6541704,
+  "tags": {
+    "name": "Patamata Lanka",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11601685554,
+  "lat": 16.5088551,
+  "lon": 80.6459179,
+  "tags": {
+    "name": "Moghalraja Puram",
+    "name:te": "మొగల్రాజపురం",
+    "place": "neighbourhood",
+    "wikidata": "Q17986840",
+    "wikipedia": "en:Mogalrajapuram"
+  }
+},
+{
+  "type": "node",
+  "id": 11601701064,
+  "lat": 16.5159579,
+  "lon": 80.6221281,
+  "tags": {
+    "name": "Hanuman Pet",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11601701065,
+  "lat": 16.5208795,
+  "lon": 80.6276102,
+  "tags": {
+    "name": "Gandhi Nagar",
+    "name:te": "గాంధీనగర్",
+    "place": "neighbourhood",
+    "wikidata": "Q113012198"
+  }
+},
+{
+  "type": "node",
+  "id": 11601704637,
+  "lat": 16.5317106,
+  "lon": 80.5990122,
+  "tags": {
+    "name": "Vidhyadharapuram",
+    "place": "suburb",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11601717406,
+  "lat": 16.5394512,
+  "lon": 80.6404977,
+  "tags": {
+    "name": "Ajit Singh Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11601717407,
+  "lat": 16.5379508,
+  "lon": 80.6535699,
+  "tags": {
+    "name": "Vambay Colony",
+    "place": "neighbourhood",
+    "postal_code": "520015",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11601741161,
+  "lat": 16.5242563,
+  "lon": 80.6385752,
+  "tags": {
+    "name": "Satyanarayana Puram",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11601747723,
+  "lat": 16.5187041,
+  "lon": 80.6128320,
+  "tags": {
+    "name": "1 Town",
+    "name:te": "ఒన్ టౌన్",
+    "place": "neighbourhood",
+    "wikidata": "Q24931274",
+    "wikipedia": "en:One Town, Vijayawada"
+  }
+},
+{
+  "type": "node",
+  "id": 11601747724,
+  "lat": 16.5247367,
+  "lon": 80.6173116,
+  "tags": {
+    "name": "Vinchipeta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11601747726,
+  "lat": 16.5350776,
+  "lon": 80.6160160,
+  "tags": {
+    "name": "Syndicate Bank Colony",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11601753432,
+  "lat": 16.5270550,
+  "lon": 80.6504121,
+  "tags": {
+    "name": "Madhura Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11601825981,
+  "lat": 16.4974683,
+  "lon": 80.6905129,
+  "tags": {
+    "name": "Kanuru",
+    "name:te": "కానూరు",
+    "place": "village",
+    "postal_code": "520007",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q2564832"
+  }
+},
+{
+  "type": "node",
+  "id": 11603155743,
+  "lat": 16.5112730,
+  "lon": 80.6275292,
+  "tags": {
+    "name": "Governorpeta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11603178150,
+  "lat": 16.5164202,
+  "lon": 80.7011850,
+  "tags": {
+    "name": "Enikepadu",
+    "name:te": "ఎనికెపాడు",
+    "place": "suburb",
+    "postal_code": "521108",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q24950884"
+  }
+},
+{
+  "type": "node",
+  "id": 11603178151,
+  "lat": 16.5210910,
+  "lon": 80.6894800,
+  "tags": {
+    "name": "Prasadampadu",
+    "name:te": "ప్రసాదంపాడు",
+    "place": "suburb",
+    "postal_code": "521108",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q16341199"
+  }
+},
+{
+  "type": "node",
+  "id": 11603178152,
+  "lat": 16.5270964,
+  "lon": 80.6790730,
+  "tags": {
+    "name": "Ramavarappadu",
+    "name:te": "రామవరప్పాడు",
+    "place": "suburb",
+    "postal_code": "521108",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7289121"
+  }
+},
+{
+  "type": "node",
+  "id": 11603212353,
+  "lat": 16.4790832,
+  "lon": 80.7154119,
+  "tags": {
+    "name": "Poranki",
+    "name:te": "పోరంకి",
+    "place": "village",
+    "postal_code": "521137",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q7229945"
+  }
+},
+{
+  "type": "node",
+  "id": 11603246274,
+  "lat": 16.4781672,
+  "lon": 80.6726933,
+  "tags": {
+    "name": "Yanamalakuduru",
+    "name:te": "యనమలకుదురు",
+    "place": "neighbourhood",
+    "postal_code": "520007",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q13007197"
+  }
+},
+{
+  "type": "node",
+  "id": 11603248766,
+  "lat": 16.5489197,
+  "lon": 80.6496014,
+  "tags": {
+    "name": "Payakapuram",
+    "place": "neighbourhood",
+    "postal_code": "520015",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11603255427,
+  "lat": 16.5041903,
+  "lon": 80.6418471,
+  "tags": {
+    "name": "Labbipet",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11603287960,
+  "lat": 16.5418761,
+  "lon": 80.6075718,
+  "tags": {
+    "name": "Kabela",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11603287961,
+  "lat": 16.5445312,
+  "lon": 80.5993447,
+  "tags": {
+    "name": "Urmila Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11603367700,
+  "lat": 16.5231206,
+  "lon": 80.6245798,
+  "tags": {
+    "name": "Pezzonipet",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11603382270,
+  "lat": 16.5258407,
+  "lon": 80.6248388,
+  "tags": {
+    "name": "Baptist Palem",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11607185471,
+  "lat": 16.5189490,
+  "lon": 80.6491526,
+  "tags": {
+    "name": "Machavaram",
+    "place": "neighbourhood",
+    "postal_code": "520004",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11607962258,
+  "lat": 16.5316075,
+  "lon": 80.6229911,
+  "tags": {
+    "name": "Rajarajeswari Peta",
+    "place": "neighbourhood",
+    "postal_code": "520003",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11607962259,
+  "lat": 16.5354823,
+  "lon": 80.6278005,
+  "tags": {
+    "name": "New Rajarajeswari Peta",
+    "place": "neighbourhood",
+    "postal_code": "520003",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11607986801,
+  "lat": 16.5124538,
+  "lon": 80.6377768,
+  "tags": {
+    "name": "Suryaraopeta",
+    "place": "neighbourhood",
+    "postal_code": "520002",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11608396726,
+  "lat": 16.4986143,
+  "lon": 80.6351518,
+  "tags": {
+    "name": "Ranigari Thota",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11608396727,
+  "lat": 16.5068860,
+  "lon": 80.6674296,
+  "tags": {
+    "name": "Bharathi Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11608415853,
+  "lat": 16.5167083,
+  "lon": 80.6796711,
+  "tags": {
+    "name": "Currency Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11608641729,
+  "lat": 16.5064562,
+  "lon": 80.6386853,
+  "tags": {
+    "name": "Giripuram",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11608677701,
+  "lat": 16.5089698,
+  "lon": 80.6388583,
+  "tags": {
+    "name": "Kasturibaipeta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11608734214,
+  "lat": 16.5129790,
+  "lon": 80.6574920,
+  "tags": {
+    "name": "Christurajupuram",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649304262,
+  "lat": 16.4984832,
+  "lon": 80.6583419,
+  "tags": {
+    "name": "Gurunanak Nagar",
+    "name:te": "గురునానక్ నగర్",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649304263,
+  "lat": 16.4854959,
+  "lon": 80.6741135,
+  "tags": {
+    "name": "Ayyappa Nagar",
+    "name:te": "అయ్యప్ప నగర్",
+    "place": "neighbourhood",
+    "postal_code": "520007",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11649308783,
+  "lat": 16.5205027,
+  "lon": 80.6403603,
+  "tags": {
+    "name": "Bavajipet",
+    "name:te": "బావజిపేట్",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649308784,
+  "lat": 16.4853053,
+  "lon": 80.6609489,
+  "tags": {
+    "name": "Ramalingeswara Nagar",
+    "name:te": "రామలింగేశ్వర నగర్",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649308785,
+  "lat": 16.4943013,
+  "lon": 80.6445467,
+  "tags": {
+    "name": "Satya Narayana Nagar",
+    "name:te": "సత్య నారాయణ నగర్",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649308786,
+  "lat": 16.4914398,
+  "lon": 80.6498100,
+  "tags": {
+    "name": "Poornachandra Nagar",
+    "name:te": "పూర్ణచంద్ర నగర్",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649310211,
+  "lat": 16.5507500,
+  "lon": 80.6596284,
+  "tags": {
+    "name": "Kandrika",
+    "name:te": "కండ్రిక",
+    "place": "neighbourhood",
+    "postal_code": "520015",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11649310212,
+  "lat": 16.5533810,
+  "lon": 80.6566852,
+  "tags": {
+    "name": "Rajiv Nagar",
+    "name:te": "రాజీవ్ నగర్",
+    "place": "neighbourhood",
+    "postal_code": "520015",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11649310213,
+  "lat": 16.5476435,
+  "lon": 80.6547672,
+  "tags": {
+    "name": "Prakashnagar",
+    "name:te": "ప్రకాష్ నగర్",
+    "place": "neighbourhood",
+    "postal_code": "520015",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11649310214,
+  "lat": 16.5404621,
+  "lon": 80.6345617,
+  "tags": {
+    "alt_name": "Rajarajeshwari Peta",
+    "name": "RR Peta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11649316892,
+  "lat": 16.5132990,
+  "lon": 80.6135243,
+  "tags": {
+    "name": "Kaleswara Rao Market",
+    "name:te": "కాళేశ్వర రావు మార్కెట్",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11658410229,
+  "lat": 16.5086963,
+  "lon": 80.6320355,
+  "tags": {
+    "name": "Buckinghampeta",
+    "place": "neighbourhood",
+    "postal_code": "520002",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11985842761,
+  "lat": 16.4309737,
+  "lon": 80.5398472,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Bethapudi",
+    "place": "neighbourhood",
+    "postal_code": "522240",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11989681048,
+  "lat": 16.5262754,
+  "lon": 80.5116990,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Velagapudi",
+    "name:te": "వెలగపూడి",
+    "place": "suburb",
+    "population": "2500",
+    "postal_code": "522237",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q24943278"
+  }
+},
+{
+  "type": "node",
+  "id": 12086629658,
+  "lat": 16.4841487,
+  "lon": 80.6138623,
+  "tags": {
+    "name": "Navodaya Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12086629659,
+  "lat": 16.4847281,
+  "lon": 80.6050307,
+  "tags": {
+    "name": "Padmasaleela Bazar",
+    "place": "neighbourhood",
+    "postal_code": "522501",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 12189104960,
+  "lat": 16.5021074,
+  "lon": 80.6514420,
+  "tags": {
+    "name": "KG Gupta Municipal Employees Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12397139050,
+  "lat": 16.4885748,
+  "lon": 80.7758168,
+  "tags": {
+    "name": "B.C Colony",
+    "place": "neighbourhood",
+    "postal_code": "521151",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 12422552997,
+  "lat": 16.5098505,
+  "lon": 80.6416194,
+  "tags": {
+    "name": "Prajasakti Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12606776174,
+  "lat": 16.5132535,
+  "lon": 80.6664880,
+  "tags": {
+    "name": "Veterinary Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12993625982,
+  "lat": 16.5087637,
+  "lon": 80.7258557,
+  "tags": {
+    "name": "Nidamanuru",
+    "place": "village",
+    "postal_code": "521104",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13013345634,
+  "lat": 16.4929050,
+  "lon": 80.6117906,
+  "tags": {
+    "name": "Sundarayya Nagar",
+    "name:etymology:wikidata": "Q1846150",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13020671434,
+  "lat": 16.5007760,
+  "lon": 80.7113865,
+  "tags": {
+    "check_date": "2025-07-24",
+    "fixme": "type",
+    "fixme:type": "building",
+    "name": "Narayanapuram Colony",
+    "place": "neighbourhood",
+    "postal_code": "522004",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13136396267,
+  "lat": 16.5318176,
+  "lon": 80.5948000,
+  "tags": {
+    "name": "APHB Colony",
+    "place": "neighbourhood",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13136396268,
+  "lat": 16.5313448,
+  "lon": 80.5989277,
+  "tags": {
+    "name": "Chittinagar",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13136423547,
+  "lat": 16.5228795,
+  "lon": 80.6104104,
+  "tags": {
+    "name": "Kothapeta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13136432014,
+  "lat": 16.5221374,
+  "lon": 80.6003785,
+  "tags": {
+    "name": "Kummaripalem",
+    "place": "neighbourhood",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137350950,
+  "lat": 16.6042623,
+  "lon": 80.5315531,
+  "tags": {
+    "name": "VTPS A Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13137350951,
+  "lat": 16.6161471,
+  "lon": 80.5392335,
+  "tags": {
+    "name": "VTPS B Colony",
+    "place": "neighbourhood",
+    "postal_code": "521228",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137350952,
+  "lat": 16.6193320,
+  "lon": 80.5427071,
+  "tags": {
+    "name": "RCM New Colony",
+    "place": "neighbourhood",
+    "postal_code": "521228",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137383958,
+  "lat": 16.5690503,
+  "lon": 80.5681714,
+  "tags": {
+    "name": "Ashok Nagar",
+    "place": "neighbourhood",
+    "postal_code": "521241",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137385804,
+  "lat": 16.5853092,
+  "lon": 80.5525603,
+  "tags": {
+    "name": "Railway Colony  Guntupalli",
+    "place": "neighbourhood",
+    "postal_code": "521241",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137398007,
+  "lat": 16.5712749,
+  "lon": 80.5514142,
+  "tags": {
+    "name": "Ambedkar Nagar",
+    "place": "neighbourhood",
+    "postal_code": "507202",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137405352,
+  "lat": 16.5447255,
+  "lon": 80.6085283,
+  "tags": {
+    "name": "RR Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137410245,
+  "lat": 16.5318751,
+  "lon": 80.6116742,
+  "tags": {
+    "name": "Chittinagar",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13137417326,
+  "lat": 16.5322578,
+  "lon": 80.6412774,
+  "tags": {
+    "name": "Rama Krishna Puram",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13137417327,
+  "lat": 16.5302902,
+  "lon": 80.6316006,
+  "tags": {
+    "name": "Ayodhya Nagar",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13137418604,
+  "lat": 16.5333827,
+  "lon": 80.6450743,
+  "tags": {
+    "name": "Devi Nagar",
+    "place": "suburb",
+    "postal_code": "520015",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13143645977,
+  "lat": 16.5577891,
+  "lon": 80.6120336,
+  "tags": {
+    "name": "JNNURM Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13143853815,
+  "lat": 16.5498582,
+  "lon": 80.5733524,
+  "tags": {
+    "name": "SSS Colony",
+    "place": "hamlet",
+    "postal_code": "521224",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13146701394,
+  "lat": 16.5245514,
+  "lon": 80.6781144,
+  "tags": {
+    "name": "Ramavarappadu Junction Roads",
+    "place": "neighbourhood",
+    "postal_code": "521108",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13146701395,
+  "lat": 16.5234413,
+  "lon": 80.6658531,
+  "tags": {
+    "name": "Gunadala",
+    "place": "neighbourhood",
+    "postal_code": "520004",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13185671793,
+  "lat": 16.5813663,
+  "lon": 80.6851640,
+  "tags": {
+    "name": "Hrudaya Nagar Colony",
+    "place": "neighbourhood",
+    "postal_code": "521212",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13608649056,
+  "lat": 16.4403455,
+  "lon": 80.5680732,
+  "tags": {
+    "name": "B.R Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13608649057,
+  "lat": 16.4387334,
+  "lon": 80.5658231,
+  "tags": {
+    "name": "Baptist Peta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13608649058,
+  "lat": 16.4230874,
+  "lon": 80.5698998,
+  "tags": {
+    "name": "Bhadravathi Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13608649059,
+  "lat": 16.4427824,
+  "lon": 80.5597782,
+  "tags": {
+    "is_in:city": "Amaravati",
+    "name": "Nowluru",
+    "place": "suburb",
+    "postal_code": "522502",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13608649061,
+  "lat": 16.4045880,
+  "lon": 80.5483595,
+  "tags": {
+    "name": "Yarlagadda Subbarao Colony",
+    "place": "neighbourhood",
+    "postal_code": "522508",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13608689298,
+  "lat": 16.4189288,
+  "lon": 80.5600109,
+  "tags": {
+    "name": "Auto Nagar",
+    "place": "neighbourhood",
+    "postal_code": "522503",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13673380178,
+  "lat": 16.4332161,
+  "lon": 80.7666619,
+  "tags": {
+    "name": "Bank Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944710471,
+  "lat": 16.4902826,
+  "lon": 80.6663615,
+  "tags": {
+    "name": "JD Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944710472,
+  "lat": 16.4926002,
+  "lon": 80.6688392,
+  "tags": {
+    "name": "Auto Nagar Gate",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839665,
+  "lat": 16.4694286,
+  "lon": 80.7225270,
+  "tags": {
+    "name": "Taraka Rama Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944854591,
+  "lat": 16.4828474,
+  "lon": 80.6864813,
+  "tags": {
+    "name": "Ashok Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871505,
+  "lat": 16.4754352,
+  "lon": 80.7030563,
+  "tags": {
+    "name": "Srinagar Colony",
+    "place": "neighbourhood",
+    "postal_code": "521137",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871506,
+  "lat": 16.4757881,
+  "lon": 80.7171035,
+  "tags": {
+    "name": "Sitapuram Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871507,
+  "lat": 16.4830641,
+  "lon": 80.7093329,
+  "tags": {
+    "name": "Vasanth Nagar",
+    "place": "neighbourhood",
+    "postal_code": "521137",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871508,
+  "lat": 16.4876258,
+  "lon": 80.7137247,
+  "tags": {
+    "name": "Rajamatha Nagar",
+    "place": "neighbourhood",
+    "postal_code": "522004",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871509,
+  "lat": 16.4921593,
+  "lon": 80.7115418,
+  "tags": {
+    "name": "Girijapuram Colony",
+    "place": "neighbourhood",
+    "postal_code": "522004",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871510,
+  "lat": 16.4934842,
+  "lon": 80.7178854,
+  "tags": {
+    "name": "Poranki Rural",
+    "place": "village",
+    "postal_code": "521137",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871511,
+  "lat": 16.4809357,
+  "lon": 80.7009382,
+  "tags": {
+    "name": "Lakshmipuram Colony",
+    "place": "neighbourhood",
+    "postal_code": "521137",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871512,
+  "lat": 16.4629953,
+  "lon": 80.7183026,
+  "tags": {
+    "name": "B R NAGAR",
+    "place": "neighbourhood",
+    "postal_code": "521139",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871513,
+  "lat": 16.4609143,
+  "lon": 80.7149973,
+  "tags": {
+    "name": "Koundanya Nagar",
+    "place": "neighbourhood",
+    "postal_code": "521139",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871514,
+  "lat": 16.4554802,
+  "lon": 80.7148580,
+  "tags": {
+    "name": "Ambedkar Colony",
+    "place": "neighbourhood",
+    "postal_code": "521139",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871515,
+  "lat": 16.4803332,
+  "lon": 80.6939652,
+  "tags": {
+    "name": "Srinivasanagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871516,
+  "lat": 16.4866159,
+  "lon": 80.6875170,
+  "tags": {
+    "name": "Chalasani Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520007",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944871517,
+  "lat": 16.4932142,
+  "lon": 80.6868782,
+  "tags": {
+    "name": "Mytri Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520007",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13944889035,
+  "lat": 16.4895242,
+  "lon": 80.6545622,
+  "tags": {
+    "name": "Eenadu Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944889036,
+  "lat": 16.5028687,
+  "lon": 80.6233583,
+  "tags": {
+    "name": "Ranadheer Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944889043,
+  "lat": 16.5031233,
+  "lon": 80.6299779,
+  "tags": {
+    "name": "Nehru Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944889044,
+  "lat": 16.5055662,
+  "lon": 80.6253249,
+  "tags": {
+    "name": "Naidupet",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944890525,
+  "lat": 16.4972534,
+  "lon": 80.6371171,
+  "tags": {
+    "name": "Balaji Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944934051,
+  "lat": 16.5071652,
+  "lon": 80.6444288,
+  "tags": {
+    "name": "Jammichettu Center",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944942926,
+  "lat": 16.5142319,
+  "lon": 80.6261445,
+  "tags": {
+    "name": "Lenin Center",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13944946043,
+  "lat": 16.4920298,
+  "lon": 80.6141248,
+  "tags": {
+    "name": "Mahanadu",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562342,
+  "lat": 16.5308223,
+  "lon": 80.6365476,
+  "tags": {
+    "name": "Ramakrishna Puram",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562343,
+  "lat": 16.5268311,
+  "lon": 80.6377625,
+  "tags": {
+    "name": "Muthyalammapdu",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562344,
+  "lat": 16.5241993,
+  "lon": 80.6235646,
+  "tags": {
+    "name": "Green Park Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562345,
+  "lat": 16.5226524,
+  "lon": 80.6230382,
+  "tags": {
+    "name": "BG Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562346,
+  "lat": 16.5207150,
+  "lon": 80.6224202,
+  "tags": {
+    "name": "Boggu Lane Railway Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562347,
+  "lat": 16.5334940,
+  "lon": 80.6153363,
+  "tags": {
+    "name": "KL Rao Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562348,
+  "lat": 16.5290069,
+  "lon": 80.6132363,
+  "tags": {
+    "name": "Fraserpeta",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562349,
+  "lat": 16.5302097,
+  "lon": 80.6125253,
+  "tags": {
+    "name": "Tailor Peta",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946562754,
+  "lat": 16.5288670,
+  "lon": 80.6451673,
+  "tags": {
+    "name": "Pushpatotha Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946609003,
+  "lat": 16.5277183,
+  "lon": 80.6263156,
+  "tags": {
+    "name": "Kedareshwarapeta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946610435,
+  "lat": 16.5318138,
+  "lon": 80.6063351,
+  "tags": {
+    "name": "RRT Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946610436,
+  "lat": 16.5305631,
+  "lon": 80.6068272,
+  "tags": {
+    "name": "Cheruvu Centre",
+    "place": "neighbourhood",
+    "postal_code": "520012",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946610437,
+  "lat": 16.5315066,
+  "lon": 80.6083750,
+  "tags": {
+    "name": "Mahanthipuram",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946610438,
+  "lat": 16.5390083,
+  "lon": 80.6131082,
+  "tags": {
+    "name": "Bheemannavaripeta",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946610442,
+  "lat": 16.5366777,
+  "lon": 80.6134589,
+  "tags": {
+    "name": "Lambadipeta",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946612501,
+  "lat": 16.5292496,
+  "lon": 80.6284637,
+  "tags": {
+    "name": "Cement Factory Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946613822,
+  "lat": 16.5231784,
+  "lon": 80.6159781,
+  "tags": {
+    "name": "LP Panja",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946613823,
+  "lat": 16.5252647,
+  "lon": 80.6143475,
+  "tags": {
+    "name": "Islampet",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946613824,
+  "lat": 16.5281390,
+  "lon": 80.6105563,
+  "tags": {
+    "name": "Ganapathi Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520001",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946639677,
+  "lat": 16.5319259,
+  "lon": 80.6521209,
+  "tags": {
+    "name": "Davu Buchiah Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946639678,
+  "lat": 16.5335067,
+  "lon": 80.6538726,
+  "tags": {
+    "name": "GVR Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946646703,
+  "lat": 16.5124438,
+  "lon": 80.6804672,
+  "tags": {
+    "name": "Sri Ramachandra Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946646704,
+  "lat": 16.5101397,
+  "lon": 80.6823726,
+  "tags": {
+    "name": "Murali Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13946646705,
+  "lat": 16.5142477,
+  "lon": 80.6746486,
+  "tags": {
+    "name": "Vijaya Lakshmi Puram",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946646706,
+  "lat": 16.5101276,
+  "lon": 80.6735626,
+  "tags": {
+    "name": "Padmavathi Nagar",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946650688,
+  "lat": 16.5051246,
+  "lon": 80.6660954,
+  "tags": {
+    "name": "Subbarao Colony",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 13946650689,
+  "lat": 16.5030179,
+  "lon": 80.6641328,
+  "tags": {
+    "name": "Vasavi Nagar Colony",
+    "place": "neighbourhood",
+    "postal_code": "520008",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 14263203291,
+  "lat": 16.5948886,
+  "lon": 80.5254933,
+  "tags": {
+    "name": "Security Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14263233805,
+  "lat": 16.6162808,
+  "lon": 80.5371361,
+  "tags": {
+    "name": "Sivalayam B Colony",
+    "place": "neighbourhood",
+    "postal_code": "521228",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 14263233806,
+  "lat": 16.6144909,
+  "lon": 80.5393541,
+  "tags": {
+    "name": "New B'colony",
+    "place": "neighbourhood",
+    "postal_code": "521228",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 14263233807,
+  "lat": 16.6116057,
+  "lon": 80.5407831,
+  "tags": {
+    "name": "Old B Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14263233808,
+  "lat": 16.6114057,
+  "lon": 80.5387880,
+  "tags": {
+    "name": "Malkapuram",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

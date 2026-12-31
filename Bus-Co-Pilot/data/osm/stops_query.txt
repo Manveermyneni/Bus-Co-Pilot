@@ -1,0 +1,8 @@
+[out:json][timeout:50];
+(
+ relation["route"="bus"](16.40,80.50,16.62,80.78);
+ node["highway"="bus_stop"](16.40,80.50,16.62,80.78);
+ nwr["amenity"="bus_station"](16.40,80.50,16.62,80.78);
+ node["public_transport"="platform"](16.40,80.50,16.62,80.78);
+);
+out body center;

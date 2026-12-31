@@ -1,0 +1,3150 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T07:02:54Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1927923517,
+  "lat": 16.3239259,
+  "lon": 80.8649460,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1927926590,
+  "lat": 16.3215354,
+  "lon": 80.8665057,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 2294633457,
+  "lat": 16.5007392,
+  "lon": 80.6461184,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kandhari",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3521447062,
+  "lat": 16.6050291,
+  "lon": 80.4865126,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3521447064,
+  "lat": 16.6051130,
+  "lon": 80.4975090,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3521447065,
+  "lat": 16.6048815,
+  "lon": 80.4991929,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3521447071,
+  "lat": 16.5684925,
+  "lon": 80.5427236,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Hari mama home",
+    "name:en": "Hari mama home"
+  }
+},
+{
+  "type": "node",
+  "id": 3521447077,
+  "lat": 16.4971437,
+  "lon": 80.6534798,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Private Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3776190220,
+  "lat": 16.4954736,
+  "lon": 80.6508024,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "KLU busstop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4066539814,
+  "lat": 16.5191428,
+  "lon": 80.6740648,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "ESI Bus Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 4115404289,
+  "lat": 16.3498889,
+  "lon": 80.4814391,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Venigandla "
+  }
+},
+{
+  "type": "node",
+  "id": 4170168392,
+  "lat": 16.5383988,
+  "lon": 80.6139636,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "bimanavaripet"
+  }
+},
+{
+  "type": "node",
+  "id": 4170169389,
+  "lat": 16.5414655,
+  "lon": 80.6130734,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Milk projecT"
+  }
+},
+{
+  "type": "node",
+  "id": 4360170391,
+  "lat": 16.5177744,
+  "lon": 80.6199189,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Vijayawada Railway Station City Bus Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5305977723,
+  "lat": 16.4136816,
+  "lon": 80.6483459,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Nutakki Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5309946607,
+  "lat": 16.3824893,
+  "lon": 80.4341581,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Lam Bus Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5358203125,
+  "lat": 16.4063118,
+  "lon": 80.6222484,
+  "tags": {
+    "addr:street": "revedrapadu busstand",
+    "highway": "bus_stop",
+    "name": "Purnavardhan",
+    "opening_hours": "Mo-Su 00:00-12:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5358206972,
+  "lat": 16.4064067,
+  "lon": 80.6221600,
+  "tags": {
+    "addr:street": "high school road revandra padu",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Bus shulter",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5360189216,
+  "lat": 16.4657674,
+  "lon": 80.6363206,
+  "tags": {
+    "addr:street": "Prathooru rpod",
+    "description": "bus stop Prathooru",
+    "highway": "bus_stop",
+    "name": "Prathooru bus stand"
+  }
+},
+{
+  "type": "node",
+  "id": 5360201236,
+  "lat": 16.4657477,
+  "lon": 80.6362798,
+  "tags": {
+    "addr:street": "Pathuru main road",
+    "highway": "bus_stop",
+    "name": "Bus Stop Pathuru"
+  }
+},
+{
+  "type": "node",
+  "id": 6163168685,
+  "lat": 16.4479699,
+  "lon": 80.8330747,
+  "tags": {
+    "bench": "yes",
+    "highway": "bus_stop",
+    "name": "Manikonda bus stop",
+    "public_transport": "platform",
+    "route_ref": "Vijayawada to Gudiwada",
+    "shelter": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6202684386,
+  "lat": 16.5173179,
+  "lon": 80.6264294,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 6372598912,
+  "lat": 16.4961015,
+  "lon": 80.7584666,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6566778569,
+  "lat": 16.5123638,
+  "lon": 80.6149124,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kaleswara Rao Market",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6679460086,
+  "lat": 16.5125556,
+  "lon": 80.6049356,
+  "tags": {
+    "amenity": "bus_station",
+    "check_date": "2025-07-24",
+    "name": "Religious bus stop"
+  }
+},
+{
+  "type": "node",
+  "id": 6679462785,
+  "lat": 16.5172905,
+  "lon": 80.6193900,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Vijayawada Railway Station Bus Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 6679462886,
+  "lat": 16.4973590,
+  "lon": 80.5821777,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Bus no.301,345 to Vijayawada ( Undavalli Cave Temple Bus Stop )",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6679462985,
+  "lat": 16.5132441,
+  "lon": 80.6055911,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Temple Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6776267385,
+  "lat": 16.5524114,
+  "lon": 80.7265244,
+  "tags": {
+    "addr:street": "Gandhibomma center",
+    "amenity": "bus_station",
+    "name": "Bus  stand"
+  }
+},
+{
+  "type": "node",
+  "id": 7287544586,
+  "lat": 16.4271908,
+  "lon": 80.6562869,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "YSR center"
+  }
+},
+{
+  "type": "node",
+  "id": 7796548273,
+  "lat": 16.5886012,
+  "lon": 80.5219017,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ibrahimpatnam City Bus stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8365217966,
+  "lat": 16.5059278,
+  "lon": 80.6308320,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "American Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 8365217967,
+  "lat": 16.5061754,
+  "lon": 80.6312233,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "American Hospital",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8365223799,
+  "lat": 16.5173360,
+  "lon": 80.6197987,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Vijayawada Railway Station City Bus Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 9409621968,
+  "lat": 16.5199971,
+  "lon": 80.6309410,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "network": "Vijayawada BRTS",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9409621969,
+  "lat": 16.5198863,
+  "lon": 80.6316424,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "network": "Vijayawada BRTS",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9409621970,
+  "lat": 16.5211227,
+  "lon": 80.6376330,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Durgapuram bus stop (brts road)",
+    "network": "Vijayawada BRTS",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9409621971,
+  "lat": 16.5212784,
+  "lon": 80.6385862,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "image": "https://commons.wikimedia.org/wiki/File:Parking_Place_,_B.R.T.S_,_Middle_Road_,_Food_junction.jpg",
+    "network": "Vijayawada BRTS",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9409621972,
+  "lat": 16.5224550,
+  "lon": 80.6439563,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "network": "Vijayawada BRTS",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9409621973,
+  "lat": 16.5225647,
+  "lon": 80.6449400,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "network": "Vijayawada BRTS",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10105868976,
+  "lat": 16.5010476,
+  "lon": 80.6446422,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10105868994,
+  "lat": 16.5069544,
+  "lon": 80.6439580,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jammi Chettu Center",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10105868995,
+  "lat": 16.5078797,
+  "lon": 80.6424132,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10105879461,
+  "lat": 16.4967747,
+  "lon": 80.6583125,
+  "tags": {
+    "amenity": "bus_station",
+    "bench": "yes",
+    "bus": "yes",
+    "check_date": "2025-07-11",
+    "name": "Eenadu Bus Stop",
+    "public_transport": "station",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10833689989,
+  "lat": 16.2954355,
+  "lon": 80.4564180,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2024-06-15",
+    "loc_name": "RTC Bus Stand",
+    "name": "APSRTC NTR Bus Station , Guntur",
+    "public_transport": "station",
+    "wikimedia_commons": "Category:NTR_bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833689992,
+  "lat": 16.2973358,
+  "lon": 80.4567426,
+  "tags": {
+    "addr:city": "Guntur",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "loc_name": "RTC Palnadu Bus Stand",
+    "name": "APSRTC Palnadu Bus Station",
+    "operator": "APSRTC",
+    "operator:wikidata": "Q4754395",
+    "public_transport": "station",
+    "wikimedia_commons": "Category:NTR_bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833689993,
+  "lat": 16.2911540,
+  "lon": 80.4256550,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Chuttagunta Circle Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833689994,
+  "lat": 16.2908406,
+  "lon": 80.4255379,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Chuttagunta Circle Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796045,
+  "lat": 16.5084477,
+  "lon": 80.6151612,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC  Arrival Block",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796046,
+  "lat": 16.5084443,
+  "lon": 80.6162100,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Departure Block",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796049,
+  "lat": 16.5101295,
+  "lon": 80.6163162,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "City Bus Terminal",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796054,
+  "lat": 16.5258626,
+  "lon": 80.5940276,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Swathi Theatre Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796055,
+  "lat": 16.5256976,
+  "lon": 80.5938942,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Swathi Theatre Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796056,
+  "lat": 16.5405539,
+  "lon": 80.5824680,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gollapudi Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796057,
+  "lat": 16.5401684,
+  "lon": 80.5823345,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gollapudi Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796058,
+  "lat": 16.5662153,
+  "lon": 80.5488867,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Guntupalle Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796059,
+  "lat": 16.5669618,
+  "lon": 80.5471153,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Guntupalle Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796060,
+  "lat": 16.5886177,
+  "lon": 80.5212056,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ibrahimpatnam City Bus stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796061,
+  "lat": 16.6859448,
+  "lon": 80.3892618,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Kanchikacherla",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833796091,
+  "lat": 16.6786503,
+  "lon": 80.7827667,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Agirepalli Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811971,
+  "lat": 16.4337196,
+  "lon": 80.7679044,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Kankipadu",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811974,
+  "lat": 16.4338509,
+  "lon": 80.5655182,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Manglagiri",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811975,
+  "lat": 16.4267794,
+  "lon": 80.5771296,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tenali Flyover",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811976,
+  "lat": 16.4261079,
+  "lon": 80.5773732,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tenali Flyover",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811977,
+  "lat": 16.4121581,
+  "lon": 80.5584127,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mangalagiri Bypass",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811978,
+  "lat": 16.4116031,
+  "lon": 80.5590264,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mangalagiri Bypass Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811980,
+  "lat": 16.4151318,
+  "lon": 80.5600957,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "NRI Hospital Bus Stop , Mangalagri",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833811981,
+  "lat": 16.4148650,
+  "lon": 80.5601992,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "NRI Hospital Bus Stop , Mangalagri",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816474,
+  "lat": 16.3603478,
+  "lon": 80.8521487,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Vuyyuru",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816481,
+  "lat": 16.5436291,
+  "lon": 80.8076558,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2025-07-12",
+    "name": "APSRTC Bus Station , Gannavaram",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816491,
+  "lat": 16.4975873,
+  "lon": 80.6541212,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2025-07-11",
+    "name": "Benz Circle Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816499,
+  "lat": 16.5008847,
+  "lon": 80.6341332,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Krishnalanka Varadhi",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816500,
+  "lat": 16.5016608,
+  "lon": 80.6344878,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Krishnalanka Varadhi Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816501,
+  "lat": 16.5019848,
+  "lon": 80.6334363,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Krishnalanka Varadhi",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816502,
+  "lat": 16.5246157,
+  "lon": 80.6785225,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ramavarappadu  Outer Ring Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10833816503,
+  "lat": 16.5236889,
+  "lon": 80.6775606,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ramavarappadu  Outer Ring Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10841388787,
+  "lat": 16.5087879,
+  "lon": 80.6622803,
+  "tags": {
+    "addr:city": "Vijayawada",
+    "addr:housenumber": "54-16-8/29",
+    "addr:postcode": "520008",
+    "addr:street": "Opp. to Loyola College, Venkateswara Nagar, Sri Venkateshwara Colony, Veterinary Colony,",
+    "air_conditioning": "yes",
+    "bar": "no",
+    "brand": "The Eden Park Boutique Hotel",
+    "description": "Hotel EDEN PARK is well-equipped to host corporates, families, tourists, solo-travelers, business travelers and holiday travelers with varied needs.",
+    "email": "reservations@edenparkvijayawada.com",
+    "highway": "bus_stop",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "Jio",
+    "name": "The Eden Park Boutique Hotel",
+    "operator": "Mahesh Babu",
+    "payment:american_express": "yes",
+    "payment:app": "yes",
+    "payment:apple_pay": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:diners_club": "yes",
+    "payment:discover_card": "yes",
+    "payment:girocard": "yes",
+    "payment:google_pay": "yes",
+    "payment:jcb": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:mastercard_contactless": "yes",
+    "payment:paypal": "yes",
+    "payment:unionpay": "yes",
+    "payment:uta": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "payment:visa_electron": "yes",
+    "payment:wechat": "yes",
+    "phone": "+919291651111",
+    "ref:vatin": "37AENFS8531H1ZI",
+    "reservation": "yes",
+    "rooms": "45",
+    "smoking": "dedicated",
+    "source": "survey;local knowledge;aerial imagery;gps;osm notes;streetlevel imagery",
+    "stars": "3",
+    "start_date": "2022-06-01",
+    "tourism": "hotel",
+    "website": "https://edenparkvijayawada.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10996790677,
+  "lat": 16.5714765,
+  "lon": 80.7913650,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11031709953,
+  "lat": 16.3589805,
+  "lon": 80.4032302,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gorlavaripalem Bus stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11039325066,
+  "lat": 16.2928054,
+  "lon": 80.4431297,
+  "tags": {
+    "name": "Market Bus Stand",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11042907061,
+  "lat": 16.5292506,
+  "lon": 80.4712159,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Thullur",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11330254132,
+  "lat": 16.6797882,
+  "lon": 80.7832178,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Agirepalli",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11330388106,
+  "lat": 16.5105718,
+  "lon": 80.7292737,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Nidamanuru Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11330388107,
+  "lat": 16.5108323,
+  "lon": 80.7158464,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2025-07-10",
+    "name": "Nidamanuru Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11330388131,
+  "lat": 16.4587663,
+  "lon": 80.6825247,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Pedapulipaka Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11330388156,
+  "lat": 16.4506306,
+  "lon": 80.7453790,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Edupugallu Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11383511835,
+  "lat": 16.4716644,
+  "lon": 80.4029885,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Mothadaka  Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11383511884,
+  "lat": 16.4103376,
+  "lon": 80.4198822,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Thadikonda X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11383511922,
+  "lat": 16.3670386,
+  "lon": 80.4344390,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Lam Farms Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11383511960,
+  "lat": 16.3424531,
+  "lon": 80.4391728,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Gorantla Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11383511962,
+  "lat": 16.3304110,
+  "lon": 80.4383398,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Government Hospital Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11573018974,
+  "lat": 16.5070630,
+  "lon": 80.6441738,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jammi Chettu Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11578427759,
+  "lat": 16.5144096,
+  "lon": 80.6325649,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vijaya Talkies",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11578427760,
+  "lat": 16.5145101,
+  "lon": 80.6263294,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lenin Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11578437955,
+  "lat": 16.5084280,
+  "lon": 80.6249564,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ragavaiah Park",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11581140149,
+  "lat": 16.5235907,
+  "lon": 80.6613210,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gunadala Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11581140150,
+  "lat": 16.5231031,
+  "lon": 80.6605561,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gunadala Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11583144750,
+  "lat": 16.5025661,
+  "lon": 80.6403450,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11664626238,
+  "lat": 16.5059975,
+  "lon": 80.6475020,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Siddhartha College",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11664626241,
+  "lat": 16.5061366,
+  "lon": 80.6483969,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11687222916,
+  "lat": 16.2968837,
+  "lon": 80.4565096,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "APSRTC Vijayawada Non-Stop & Pallevelugu  Terminal",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11687227884,
+  "lat": 16.3351299,
+  "lon": 80.4875064,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2024-03-03",
+    "name": "APSRTC Bus Station , Pedakakani",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11687227898,
+  "lat": 16.3798815,
+  "lon": 80.5254966,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Nagarjuna University",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11687288048,
+  "lat": 16.5109270,
+  "lon": 80.6312537,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11687288050,
+  "lat": 16.5095676,
+  "lon": 80.6379240,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pushpa Hotel",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11761418199,
+  "lat": 16.3280389,
+  "lon": 80.4838545,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Y Junction",
+    "operator": "APSRTC",
+    "operator:wikidata": "Q4754395",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11761418236,
+  "lat": 16.3626207,
+  "lon": 80.5000180,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Namburu X Road",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11761418261,
+  "lat": 16.3622571,
+  "lon": 80.5007090,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Namburu X Road",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11761418286,
+  "lat": 16.3907414,
+  "lon": 80.5387590,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kaza",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11761418342,
+  "lat": 16.4576814,
+  "lon": 80.6074649,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vaddeswaram X Road",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11761418435,
+  "lat": 16.4841232,
+  "lon": 80.6191439,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sundarayya Nagar",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12192892965,
+  "lat": 16.5382536,
+  "lon": 80.6411198,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 12192899699,
+  "lat": 16.5383928,
+  "lon": 80.6411431,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 12433203298,
+  "lat": 16.4919496,
+  "lon": 80.6681619,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12439001140,
+  "lat": 16.5582054,
+  "lon": 80.5668640,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12607610878,
+  "lat": 16.4984418,
+  "lon": 80.6526978,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Benz Circle",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12792065912,
+  "lat": 16.5278506,
+  "lon": 80.7857537,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12848683091,
+  "lat": 16.4996547,
+  "lon": 80.6378390,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "KLU Busstop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12848688848,
+  "lat": 16.4938399,
+  "lon": 80.6472265,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "KLU Busstop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12854865825,
+  "lat": 16.5286936,
+  "lon": 80.6379626,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Budameru Vantena",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12862180030,
+  "lat": 16.4969828,
+  "lon": 80.6561118,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Eenadu Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12874785899,
+  "lat": 16.3413748,
+  "lon": 80.4390870,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gorantla Bus stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12991036678,
+  "lat": 16.5077150,
+  "lon": 80.6152077,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Vijayawada Bus Stand",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12991055395,
+  "lat": 16.4906753,
+  "lon": 80.6889666,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bhayanagar Center Bus Stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12991061044,
+  "lat": 16.4760778,
+  "lon": 80.7074318,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Bus Stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12991067184,
+  "lat": 16.5095675,
+  "lon": 80.7199944,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Nidamanuru Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12991083486,
+  "lat": 16.4930318,
+  "lon": 80.6897328,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kennedy Bus Stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12991184932,
+  "lat": 16.5094998,
+  "lon": 80.7199577,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12991187992,
+  "lat": 16.5003813,
+  "lon": 80.6731564,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Busstop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12992002012,
+  "lat": 16.4976409,
+  "lon": 80.6907869,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Anne Sivanageswarao Bus Shelter",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12992002013,
+  "lat": 16.4975763,
+  "lon": 80.6908236,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "Anne Sivanageswarao Bus Shelter",
+    "public_transport": "platform",
+    "reg_name": "Kanuru",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12992002014,
+  "lat": 16.4981382,
+  "lon": 80.6909140,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "Anne Sivanageswarao Bus Shelter",
+    "public_transport": "platform",
+    "reg_name": "Kanuru",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12992204000,
+  "lat": 16.5175106,
+  "lon": 80.6450497,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993462700,
+  "lat": 16.4844547,
+  "lon": 80.5753183,
+  "tags": {
+    "addr:housenumber": "1-170/B",
+    "addr:street": "Boddurai Center",
+    "bus": "yes",
+    "check_date": "2025-07-11",
+    "highway": "bus_stop",
+    "name": "Boddurai Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993621808,
+  "lat": 16.5104552,
+  "lon": 80.7292562,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993637903,
+  "lat": 16.5232005,
+  "lon": 80.6685651,
+  "tags": {
+    "addr:housenumber": "Jeevan mobile Accessories",
+    "addr:street": "ESI Road",
+    "bus": "yes",
+    "check_date": "2025-07-11",
+    "fixme": "type",
+    "fixme:type": "shop",
+    "highway": "bus_stop",
+    "name": "Jeevan Mobile Accessories",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993648772,
+  "lat": 16.4896946,
+  "lon": 80.6745721,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Masjid E Aqsa Bus Stop ,near Masjid E Aqsa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993656828,
+  "lat": 16.4896946,
+  "lon": 80.6745721,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Masjid E Aqsa Bus Stop, Beside Masjid E Aqsha",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993657050,
+  "lat": 16.5095496,
+  "lon": 80.7199645,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Busstop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993702348,
+  "lat": 16.5105591,
+  "lon": 80.7292766,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993711578,
+  "lat": 16.5236639,
+  "lon": 80.6775254,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993711579,
+  "lat": 16.5236642,
+  "lon": 80.6775369,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993716102,
+  "lat": 16.5236437,
+  "lon": 80.6775083,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12993788309,
+  "lat": 16.5240677,
+  "lon": 80.6769479,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ramavarappadu Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12994127654,
+  "lat": 16.4906913,
+  "lon": 80.6711891,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Station , Autonagar",
+    "name:en": "Autonagar",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12994300192,
+  "lat": 16.5192505,
+  "lon": 80.6522431,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12994304223,
+  "lat": 16.4841806,
+  "lon": 80.6860124,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "name": "Bus Stop",
+    "name:en": "Kamayyathopu",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12994354887,
+  "lat": 16.4971263,
+  "lon": 80.7582022,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12994359703,
+  "lat": 16.5238233,
+  "lon": 80.6721786,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12994369258,
+  "lat": 16.4971798,
+  "lon": 80.7582010,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12995213737,
+  "lat": 16.4267601,
+  "lon": 80.5771315,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop",
+    "name:en": "Tenail Flyover",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12996851038,
+  "lat": 16.5172256,
+  "lon": 80.6320934,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12996859201,
+  "lat": 16.5161500,
+  "lon": 80.6397377,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12999604989,
+  "lat": 16.5120748,
+  "lon": 80.6258598,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "NTR Complex",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12999604990,
+  "lat": 16.5100972,
+  "lon": 80.6347559,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13001406940,
+  "lat": 16.5098377,
+  "lon": 80.6380312,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750810,
+  "lat": 16.5076295,
+  "lon": 80.6419512,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750811,
+  "lat": 16.5095762,
+  "lon": 80.6312002,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750812,
+  "lat": 16.5105138,
+  "lon": 80.6263052,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Beasant Road",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750813,
+  "lat": 16.5116794,
+  "lon": 80.6132613,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kaleswara Rao Market",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750814,
+  "lat": 16.5197973,
+  "lon": 80.6023245,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kummaripalem",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750815,
+  "lat": 16.5306358,
+  "lon": 80.6057338,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cheruvu Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750816,
+  "lat": 16.5329131,
+  "lon": 80.6059637,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sitara Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750817,
+  "lat": 16.5379486,
+  "lon": 80.5995590,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Church Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750818,
+  "lat": 16.5409163,
+  "lon": 80.6012460,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750819,
+  "lat": 16.5378139,
+  "lon": 80.5996733,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Church Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750821,
+  "lat": 16.5331867,
+  "lon": 80.6061442,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sitara Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750822,
+  "lat": 16.5307514,
+  "lon": 80.6058474,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cheruvu Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13005750823,
+  "lat": 16.5241137,
+  "lon": 80.6041575,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Nalugu Stambala Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006695745,
+  "lat": 16.4457270,
+  "lon": 80.5942237,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Police Headquarters",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006695746,
+  "lat": 16.4498328,
+  "lon": 80.5987015,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006695747,
+  "lat": 16.4375521,
+  "lon": 80.5856845,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798965,
+  "lat": 16.5132250,
+  "lon": 80.6230092,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Challapalli Bunglow",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798967,
+  "lat": 16.5162873,
+  "lon": 80.6245916,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798968,
+  "lat": 16.5172160,
+  "lon": 80.6231357,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798969,
+  "lat": 16.5198669,
+  "lon": 80.6265638,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gymkhana Club",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798970,
+  "lat": 16.5215110,
+  "lon": 80.6286838,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798971,
+  "lat": 16.5239059,
+  "lon": 80.6315298,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798973,
+  "lat": 16.5274733,
+  "lon": 80.6386843,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Budameru Vantena",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798974,
+  "lat": 16.5379252,
+  "lon": 80.6364056,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798975,
+  "lat": 16.5394837,
+  "lon": 80.6324301,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798977,
+  "lat": 16.5357275,
+  "lon": 80.6265926,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rajarajeswari Peta",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798978,
+  "lat": 16.5350235,
+  "lon": 80.6282997,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798980,
+  "lat": 16.5239848,
+  "lon": 80.6304431,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798981,
+  "lat": 16.5198435,
+  "lon": 80.6255252,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798982,
+  "lat": 16.5146762,
+  "lon": 80.6274270,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lenin Center",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798983,
+  "lat": 16.5133836,
+  "lon": 80.6256571,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798984,
+  "lat": 16.5128840,
+  "lon": 80.6228587,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Challapalli Bunglow",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798985,
+  "lat": 16.5036204,
+  "lon": 80.6384066,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798986,
+  "lat": 16.5023058,
+  "lon": 80.6418683,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "PVP",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798987,
+  "lat": 16.5077135,
+  "lon": 80.6261285,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ragavayya Park",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798988,
+  "lat": 16.4708878,
+  "lon": 80.6145060,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006798989,
+  "lat": 16.4801662,
+  "lon": 80.6170467,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tadepalli",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006799417,
+  "lat": 16.4820851,
+  "lon": 80.6915731,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Siddhartha College Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006799418,
+  "lat": 16.4795467,
+  "lon": 80.6986366,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tadigadapa City Bus Stop",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13006801536,
+  "lat": 16.4885092,
+  "lon": 80.5583403,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Krishnaiah Palem",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13009018501,
+  "lat": 16.4799409,
+  "lon": 80.6170256,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tadepalli",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13009018516,
+  "lat": 16.5143483,
+  "lon": 80.5166767,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "AP Secretariat",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13009243240,
+  "lat": 16.5378049,
+  "lon": 80.6366395,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13013345635,
+  "lat": 16.4838684,
+  "lon": 80.6198187,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sundarayya Nagar",
+    "operator": "APSRTC",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13013345637,
+  "lat": 16.4885947,
+  "lon": 80.5583854,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Krishnaiah Palem",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13013345638,
+  "lat": 16.5682842,
+  "lon": 80.4132497,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vykuntapuram",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13013345639,
+  "lat": 16.5684055,
+  "lon": 80.4131828,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vykuntapuram",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13017497004,
+  "lat": 16.5192879,
+  "lon": 80.6518729,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13143661555,
+  "lat": 16.5420517,
+  "lon": 80.6090414,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kabela",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13164206000,
+  "lat": 16.5844487,
+  "lon": 80.5516044,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Wagon workshop Colony Center APSRTC City Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13164255801,
+  "lat": 16.5865618,
+  "lon": 80.5501609,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Wagon Workshop Colony APSRTC City Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13288821135,
+  "lat": 16.4445883,
+  "lon": 80.5859376,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "AIIMS City Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13288821136,
+  "lat": 16.4445117,
+  "lon": 80.5864156,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "AIIMS City Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13687684397,
+  "lat": 16.5210661,
+  "lon": 80.4875063,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Stop  - Andhra Pradesh High Court Parking Area",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13687684398,
+  "lat": 16.5210539,
+  "lon": 80.4870274,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Parking at Andhra Pradesh High Court",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13687684399,
+  "lat": 16.5213555,
+  "lon": 80.4871733,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC Bus Stop , Andhra Pradesh High Court",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13760485989,
+  "lat": 16.5207490,
+  "lon": 80.4879075,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Andhra Pradesh High Court Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13944710469,
+  "lat": 16.4839805,
+  "lon": 80.6859178,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Kanuru X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944710470,
+  "lat": 16.4838454,
+  "lon": 80.6857500,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Kanuru X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944713579,
+  "lat": 16.4760359,
+  "lon": 80.7068315,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Poranki Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944713580,
+  "lat": 16.4762613,
+  "lon": 80.7069045,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Poranki Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944713581,
+  "lat": 16.4789917,
+  "lon": 80.6991844,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Tadigadapa Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944713582,
+  "lat": 16.4792728,
+  "lon": 80.6992022,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Tadigadapa Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839636,
+  "lat": 16.3485523,
+  "lon": 80.8918540,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Gopuvanipalem Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839637,
+  "lat": 16.3488718,
+  "lon": 80.8920937,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Gopuvanipalem Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839650,
+  "lat": 16.3558182,
+  "lon": 80.8780695,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Mantada Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839651,
+  "lat": 16.3712819,
+  "lon": 80.8374026,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Vuyyuru Bypass-Tandava Lakshmi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839652,
+  "lat": 16.3718322,
+  "lon": 80.8377921,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Vuyyuru Bypass-Tandava Lakshmi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839653,
+  "lat": 16.3707444,
+  "lon": 80.8378668,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Vuyyuru Bypass-Tandava Lakshmi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839654,
+  "lat": 16.3822221,
+  "lon": 80.8260270,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Chinna Ogirala X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839655,
+  "lat": 16.3825408,
+  "lon": 80.8265638,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Chinna Ogirala X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839656,
+  "lat": 16.3933759,
+  "lon": 80.8137116,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Pedda Ogirala Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839657,
+  "lat": 16.3936906,
+  "lon": 80.8142101,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Pedda Ogirala Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839658,
+  "lat": 16.4024902,
+  "lon": 80.8014023,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Nepalli Masjid Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839659,
+  "lat": 16.4022182,
+  "lon": 80.8012280,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Nepalli Masjid Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839660,
+  "lat": 16.4034030,
+  "lon": 80.8000798,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Nepalli  Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839661,
+  "lat": 16.4031304,
+  "lon": 80.7998490,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Nepalli  Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839662,
+  "lat": 16.4172840,
+  "lon": 80.7821790,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Prodduturu X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839663,
+  "lat": 16.4174072,
+  "lon": 80.7823721,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Prodduturu X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839664,
+  "lat": 16.4507878,
+  "lon": 80.7456830,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Edupugallu Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839670,
+  "lat": 16.4613375,
+  "lon": 80.7349938,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Vijay Spinning Mills  Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839671,
+  "lat": 16.4616169,
+  "lon": 80.7352544,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Vijay Spinning Mills  Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839676,
+  "lat": 16.4712240,
+  "lon": 80.7200948,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Penamaluru X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944839677,
+  "lat": 16.4714394,
+  "lon": 80.7202488,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Penamaluru X Roads Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944880762,
+  "lat": 16.5070847,
+  "lon": 80.6399951,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Kasturibaipet Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944902987,
+  "lat": 16.4819232,
+  "lon": 80.6912331,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Siddhartha College Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944903337,
+  "lat": 16.4980527,
+  "lon": 80.6537824,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Benz Circle Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944937291,
+  "lat": 16.5092112,
+  "lon": 80.6340981,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "State Guest House Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944937292,
+  "lat": 16.5090000,
+  "lon": 80.6340317,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "State Guest House Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944942634,
+  "lat": 16.5531874,
+  "lon": 80.6176413,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "JNNURM Colony Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13944942635,
+  "lat": 16.5529036,
+  "lon": 80.6179160,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "JNNURM Colony Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 14263265080,
+  "lat": 16.6236709,
+  "lon": 80.5462305,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kondapally",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14263265081,
+  "lat": 16.6278932,
+  "lon": 80.5465392,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kondapalli Station",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "way",
+  "id": 1245318381,
+  "center": {
+    "lat": 16.5088038,
+    "lon": 80.6156014
+  },
+  "nodes": [
+    11577134689,
+    11577134690,
+    11577134691,
+    11577134692,
+    11577134693,
+    11577134694,
+    12596396961,
+    12596396962,
+    11577134695,
+    11577134696,
+    11577134697,
+    11577134698,
+    11577134699,
+    11577134700,
+    11577134701,
+    11577134702,
+    11577134703,
+    11577134704,
+    11577134705,
+    11577134706,
+    11577134707,
+    11577134708,
+    11577134709,
+    11577134710,
+    11577134711,
+    11577134712,
+    11577134713,
+    11577134714,
+    11577134689
+  ],
+  "tags": {
+    "alt_name": "Vijayawada Bus Stand",
+    "alt_name:en": "Vijayawada Bus Station",
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "layer": "1",
+    "name": "Pandit Nehru Bus Station , Vijayawada",
+    "name:etymology:wikidata": "Q1047",
+    "name:te": "పండిట్ నెహ్రూ బస్ స్టేషన్",
+    "public_transport": "station",
+    "wikidata": "Q7130665",
+    "wikipedia": "Pandit Nehru bus station"
+  }
+},
+{
+  "type": "way",
+  "id": 1294898868,
+  "center": {
+    "lat": 16.2960309,
+    "lon": 80.4563719
+  },
+  "nodes": [
+    12000189044,
+    12000189045,
+    12000189046,
+    12000189047,
+    13015543004,
+    12000189048,
+    13015543005,
+    13015543000,
+    13015543001,
+    12000189049,
+    12000189050,
+    12000189051,
+    12000189053,
+    12000189044
+  ],
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "APSRTC NTR Bus Stand",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1528484850,
+  "center": {
+    "lat": 16.5088302,
+    "lon": 80.6158866
+  },
+  "nodes": [
+    13928805300,
+    13928855101,
+    13928855102,
+    13928855103,
+    13928855104,
+    13928855105,
+    13928855106,
+    13928855107,
+    13928855108,
+    13928855109,
+    13928855110,
+    13928855111,
+    13928855112,
+    13928855113,
+    11577190930,
+    11577190915,
+    11577190916,
+    11577190917,
+    11577190918,
+    11577190919,
+    11577190920,
+    11577190921,
+    13928805300
+  ],
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "public_transport": "station"
+  }
+}
+
+  ]
+}

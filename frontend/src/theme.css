@@ -1,0 +1,12 @@
+/* TODO: replace with official UX4G values from ux4g.gov.in/foundations/color */
+@theme {
+  --color-bg: #FFFFFF;
+  --color-body: #150202;
+  --color-primary: #1D0A69;
+  --color-primary-tint: #EEF0FA;
+  --color-risk-high: #B91C1C;
+  --color-risk-medium: #B45309;
+  --color-risk-low: #15803D;
+
+  --font-sans: "Noto Sans", "Noto Sans Telugu", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
